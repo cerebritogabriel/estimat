@@ -840,8 +840,8 @@
   "pt": "ação às"
  },
  "k0211": {
-  "es": "Con el tiempo, ves cómo aumenta el flujo de tu satisfacción",
-  "pt": "Com o tempo, você vê como aumenta o fluxo da sua satisfação"
+  "es": "Con el tiempo, ves cómo aumenta el flujo hacia tu satisfacción",
+  "pt": "Com o tempo, você vê como aumenta o fluxo rumo à sua satisfação"
  },
  "k0212": {
   "es": "satisfacción acumulada en 31 días. Caños de colores encajan a la izquierda y llevan agua al",
@@ -3864,8 +3864,8 @@
   "pt": "Apostemos juntos"
  },
  "k0968": {
-  "es": "pero en la realidad, ¿sería siempre tan simple?",
-  "pt": "mas na realidade, seria sempre tão simples?"
+  "es": "pero en la realidad, podemos tener miles de expectativas…",
+  "pt": "mas na realidade, podemos ter milhares de expectativas…"
  },
  "k0969": {
   "es": "Qué ayuda con la soledad",
@@ -4424,12 +4424,12 @@
   "pt": "Revisão do grupo que propõe a teoria; sua função segue em debate."
  },
  "k1108": {
-  "es": "Comparamos juntos los resultados",
-  "pt": "Comparamos juntos os resultados"
+  "es": "Comparamos los resultados con lo que estimaste",
+  "pt": "Comparamos os resultados com o que você estimou"
  },
  "k1109": {
-  "es": "Mapeamos juntos tus expectativas",
-  "pt": "Mapeamos juntos suas expectativas"
+  "es": "Organizamos juntos tus expectativas",
+  "pt": "Organizamos juntos suas expectativas"
  },
  "k1110": {
   "es": "¿O tenemos miles de expectativas?",
@@ -4448,8 +4448,8 @@
   "pt": "Toda necessidade traz uma expectativa. Às vezes, esperamos coisas simples…"
  },
  "k1114": {
-  "es": "¿Sería raro sentirse abrumado con tantas expectativas, muchas veces frustradas por la realidad?",
-  "pt": "Seria estranho se sentir sobrecarregado com tantas expectativas, muitas vezes frustradas pela realidade?"
+  "es": "No es raro sentirse abrumado con tantas expectativas…",
+  "pt": "Não é estranho se sentir sobrecarregado com tantas expectativas…"
  },
  "k1115": {
   "es": "Así, tu mente puede ir aprendiendo qué te satisface más a largo plazo",
@@ -4522,5 +4522,77 @@
  "k1132": {
   "es": "¿qué necesitas mejorar a nivel corporal?",
   "pt": "o que você precisa melhorar no nível corporal?"
+ },
+ "k1133": {
+  "es": "En esos momentos reflexivos, te invitamos a abrazarlos al máximo",
+  "pt": "Nesses momentos reflexivos, convidamos você a abraçá-los ao máximo"
+ },
+ "k1134": {
+  "es": "Con tus momentos atesorados, puedes compararlos de forma ordenada:",
+  "pt": "Com seus momentos entesourados, você pode compará-los de forma ordenada:"
+ },
+ "k1135": {
+  "es": "De a poco, tu mente puede ir aprendiendo qué te satisface más a largo plazo",
+  "pt": "Aos poucos, sua mente pode ir aprendendo o que mais te satisfaz a longo prazo"
+ },
+ "k1137": {
+  "es": "Conquistar",
+  "pt": "Conquistar"
+ },
+ "k1138": {
+  "es": "Ofrecer",
+  "pt": "Oferecer"
+ },
+ "k1139": {
+  "es": "Social",
+  "pt": "Social"
+ },
+ "k1140": {
+  "es": "Emocional",
+  "pt": "Emocional"
+ },
+ "k1141": {
+  "es": "Racional",
+  "pt": "Racional"
+ },
+ "k1142": {
+  "es": "Corporal",
+  "pt": "Corporal"
+ },
+ "k1143": {
+  "es": "Toda necesidad trae expectativa, a veces,",
+  "pt": "Toda necessidade traz expectativa, às vezes,"
+ },
+ "k1144": {
+  "es": "esperamos cosas simples…",
+  "pt": "esperamos coisas simples…"
+ },
+ "k1145": {
+  "es": "Organiza tus expectativas,",
+  "pt": "Organize suas expectativas,"
+ },
+ "k1146": {
+  "es": "actúa con más claridad,",
+  "pt": "aja com mais clareza,"
+ },
+ "k1147": {
+  "es": "ajusta lo que estimas.",
+  "pt": "ajuste o que você estima."
+ },
+ "k1148": {
+  "es": "fluye con más bienestar.",
+  "pt": "flua com mais bem-estar."
+ },
+ "k1149": {
+  "es": "¿Y si aprovechamos para reflexionar con calma?",
+  "pt": "E se aproveitarmos para refletir com calma?"
+ },
+ "k1150": {
+  "es": "Bienestar",
+  "pt": "Bem-estar"
+ },
+ "k1151": {
+  "es": "…ahora sí, puedes florecer,",
+  "pt": "…agora sim, você pode florescer,"
  }
 }
