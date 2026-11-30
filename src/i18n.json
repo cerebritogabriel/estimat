@@ -8,8 +8,8 @@
   "pt": "Configurações"
  },
  "k0003": {
-  "es": "De expectativas abstractas a acciones concretas:<br>fluye hacia tu mayor bienestar",
-  "pt": "De expectativas abstratas a ações concretas:<br>flua rumo ao seu maior bem-estar"
+  "es": "De expectativas abstractas a acciones concretas:<br>sigue hacia más bienestar",
+  "pt": "De expectativas abstratas a ações concretas:<br>siga rumo a mais bem-estar"
  },
  "k0004": {
   "es": "A veces tenemos",
@@ -116,8 +116,8 @@
   "pt": "Como"
  },
  "k0030": {
-  "es": "El problema:</b> tu expectativa y tu realidad no coinciden. La brecha duele o confunde. La app ESTIMAT puede ayudarte a negociarla",
-  "pt": "O problema:<\\/b> sua expectativa e sua realidade não coincidem. A distância dói ou confunde. O app ESTIMAT pode ajudar você a negociá-la"
+  "es": "El problema:</b> tu expectativa y tu realidad no coinciden. La brecha duele o confunde. La app ESTIMAT puede ayudarte a ajustarla",
+  "pt": "O problema:<\\/b> sua expectativa e sua realidade não coincidem. A distância dói ou confunde. O app ESTIMAT pode ajudar você a ajustá-la"
  },
  "k0031": {
   "es": "En la app ESTIMAT buscamos tu bienestar a largo plazo. Proponemos un camino: comprenderte con tus propios datos, en lo que te sale bien y en lo que te sale mal. Ves dónde fallan tus predicciones sobre ti y decides mejor con eso. Que funcione es una apuesta, y te invitamos a hacerla con nosotros. Puede ayudarte mucho o poco. Al final tendrás datos para juzgar cuánto vale comprenderte en tu",
@@ -1464,8 +1464,8 @@
   "pt": "O estudo"
  },
  "k0368": {
-  "es": "Piensa qué cualidad buscar para estar más satisfecho.',ph:'Cualidad: 1 o 2 palabras',tq:'¿Por qué ser y realizar?',tp:['Es una cualidad que quieres cultivar, sin plazo. Por ejemplo: más calma, más cercanía.','<b>Ser</b> es una meta de mejora continua: una dirección sin fin, como una brújula. <b>Realizar</b> es una meta con un fin: un destino con plazo.','Hay personas más prácticas, que realizan pero pierden el largo plazo. Y personas más planeadoras, que se quedan en lo que quieren ser y no lo bajan a la tierra. Pedir las dos equilibra.','Las metas que expresan tus valores se sostienen mejor (<a href=# data-ref=val class=rfl>metas alineadas con tus valores</a>). Lo lejano lo pensamos en valores y lo cercano en acciones (<a href=# data-ref=cl class=rfl>distancia y abstracción",
-  "pt": "Pense em que qualidade buscar para ficar mais satisfeito.',ph:'Qualidade: 1 ou 2 palavras',tq:'Por que ser e realizar?',tp:['É uma qualidade que você quer cultivar, sem prazo. Por exemplo: mais calma, mais proximidade.','<b>Ser</b> é uma meta de melhoria contínua: uma direção sem fim, como uma bússola. <b>Realizar</b> é uma meta com um fim: um destino com prazo.','Há pessoas mais práticas, que realizam mas perdem o longo prazo. E pessoas mais planejadoras, que ficam no que querem ser e não o trazem para a terra. Pedir as duas equilibra.','As metas que expressam seus valores se sustentam melhor (<a href=# data-ref=val class=rfl>metas alinhadas com seus valores</a>). O distante pensamos em valores e o próximo em ações (<a href=# data-ref=cl class=rfl>distância e abstração"
+  "es": "¿En qué necesitas ser mejor? Piensa en una cualidad que quieras cultivar.',ph:'Cualidad: 1 o 2 palabras',tq:'¿Por qué empezar por ser?',tp:['Es una cualidad que quieres cultivar, sin plazo. Por ejemplo: más calma, más cercanía.','<b>Ser</b> es una meta de mejora continua: una dirección sin fin, como una brújula. Empezamos por lo que no termina, y bajamos de a poco: lo que necesitas conquistar y ofrecer, tus áreas, y al final un momento que funcionó, antes de las metas con plazo.','Las metas que expresan tus valores se sostienen mejor (<a href=# data-ref=val class=rfl>metas alineadas con tus valores</a>). Lo lejano lo pensamos en valores y lo cercano en acciones (<a href=# data-ref=cl class=rfl>distancia y abstracción",
+  "pt": "Em que você precisa ser melhor? Pense em uma qualidade que você queira cultivar.',ph:'Qualidade: 1 ou 2 palavras',tq:'Por que começar pelo ser?',tp:['É uma qualidade que você quer cultivar, sem prazo. Por exemplo: mais calma, mais proximidade.','<b>Ser</b> é uma meta de melhoria contínua: uma direção sem fim, como uma bússola. Começamos pelo que não termina e descemos aos poucos: o que você precisa conquistar e oferecer, suas áreas e, no fim, um momento que funcionou, antes das metas com prazo.','As metas que expressam seus valores se sustentam melhor (<a href=# data-ref=val class=rfl>metas alinhadas com seus valores</a>). O distante pensamos em valores e o próximo em ações (<a href=# data-ref=cl class=rfl>distância e abstração"
  },
  "k0369": {
   "es": "En la",
@@ -1532,8 +1532,8 @@
   "pt": "Lembramos sobretudo o momento mais intenso e o final. A meta-análise confirmou ambos os efeitos. Também mostrou que a duração pesa um pouco, mais do que se pensava"
  },
  "k0385": {
-  "es": "eso registras el retorno al terminar, y la curva Acumulada te muestra todo el",
-  "pt": "isso você registra o retorno ao terminar, e a curva Acumulada mostra todo o"
+  "es": "eso registras el resultado al terminar, y la curva Acumulada te muestra todo el",
+  "pt": "isso você registra o resultado ao terminar, e a curva Acumulada mostra todo o"
  },
  "k0386": {
   "es": "Personas metieron la mano en agua fría dos veces. Una prueba duró más, pero terminó menos fría. La mayoría eligió repetir la más larga",
@@ -3064,8 +3064,8 @@
   "pt": "Não foi possível ler o arquivo"
  },
  "k0768": {
-  "es": "Presentación'],[[4,32,20,21,22,6,7,8,9,10,11,28],'Mapear'],[[23,14,17,13],'Invertir",
-  "pt": "Apresentação'],[[4,32,20,21,22,6,7,8,9,10,11,28],'Mapear'],[[23,14,17,13],'Investir"
+  "es": "Presentación'],[[4,20,21,22,6,7,8,9,10,11,32,28],'Mapear'],[[23,14,17,13],'Invertir",
+  "pt": "Apresentação'],[[4,20,21,22,6,7,8,9,10,11,32,28],'Mapear'],[[23,14,17,13],'Investir"
  },
  "k0769": {
   "es": "pantalla '+(i+1)+' de '+sec[0].length+(dn?' (hecha",
@@ -4444,15 +4444,83 @@
   "pt": "expectativas simples"
  },
  "k1113": {
-  "es": "Toda necesidad trae una expectativa. A veces, son simples…",
-  "pt": "Toda necessidade traz uma expectativa. Às vezes, são simples…"
+  "es": "Toda necesidad trae una expectativa. A veces, esperamos cosas simples…",
+  "pt": "Toda necessidade traz uma expectativa. Às vezes, esperamos coisas simples…"
  },
  "k1114": {
   "es": "¿Sería raro sentirse abrumado con tantas expectativas, muchas veces frustradas por la realidad?",
   "pt": "Seria estranho se sentir sobrecarregado com tantas expectativas, muitas vezes frustradas pela realidade?"
  },
  "k1115": {
-  "es": "Al actuar, comparamos lo que esperabas con el resultado, y así tu mente va ajustando, aunque no siempre lo notes, qué te sirve más en tu realidad y qué te satisface de verdad",
-  "pt": "Ao agir, comparamos o que você esperava com o resultado, e assim sua mente vai ajustando, mesmo que você nem sempre perceba, o que mais te serve na sua realidade e o que te satisfaz de verdade"
+  "es": "Así, tu mente puede ir aprendiendo qué te satisface más a largo plazo",
+  "pt": "Assim, sua mente pode ir aprendendo o que mais te satisfaz a longo prazo"
+ },
+ "k1116": {
+  "es": "Con ESTIMAT atesoras tus momentos importantes y puedes comparar lo que esperabas con lo que pasó",
+  "pt": "Com ESTIMAT você entesoura seus momentos importantes e pode comparar o que esperava com o que aconteceu"
+ },
+ "k1117": {
+  "es": "Resultados mixtos: algunas réplicas no encontraron diferencia.",
+  "pt": "Resultados mistos: algumas réplicas não encontraram diferença."
+ },
+ "k1118": {
+  "es": "Envidia benigna y maliciosa",
+  "pt": "Inveja benigna e maliciosa"
+ },
+ "k1119": {
+  "es": "Hay dos envidias: la benigna empuja a mejorar tu posición; la maliciosa, a bajar al otro.",
+  "pt": "Há duas invejas: a benigna empurra a melhorar sua posição; a maliciosa, a rebaixar o outro."
+ },
+ "k1120": {
+  "es": "Por eso el «Úsala» propone usarla como guía, y el «Cuidado» habla de la maliciosa.",
+  "pt": "Por isso o «Use-a» propõe usá-la como guia, e o «Cuidado» fala da maliciosa."
+ },
+ "k1121": {
+  "es": "Replicado en varios países; la mayoría son estudios de recuerdo y autoinforme.",
+  "pt": "Replicado em vários países; a maioria são estudos de lembrança e autorrelato."
+ },
+ "k1122": {
+  "es": "Seguir al grupo",
+  "pt": "Seguir o grupo"
+ },
+ "k1123": {
+  "es": "Metaanálisis de 133 estudios en 17 países con la tarea de Asch: mucha gente da una respuesta errada para coincidir con el grupo, más en culturas colectivistas.",
+  "pt": "Metanálise de 133 estudos em 17 países com a tarefa de Asch: muita gente dá uma resposta errada para coincidir com o grupo, mais em culturas coletivistas."
+ },
+ "k1124": {
+  "es": "Por eso el «Cuidado» de la pertenencia dice que empuja a seguir al grupo aunque esté errado.",
+  "pt": "Por isso o «Cuidado» do pertencimento diz que empurra a seguir o grupo mesmo errado."
+ },
+ "k1125": {
+  "es": "Muy replicado; en EE. UU. la conformidad bajó desde los años 50.",
+  "pt": "Muito replicado; nos EUA a conformidade caiu desde os anos 50."
+ },
+ "k1126": {
+  "es": "¿Qué te funcionó antes?",
+  "pt": "O que funcionou para você antes?"
+ },
+ "k1127": {
+  "es": "Recuerda un momento en que lograste algo de lo que buscas. ¿Dónde estabas, qué hiciste, con quién?",
+  "pt": "Lembre um momento em que você conseguiu algo do que busca. Onde você estava, o que fez, com quem?"
+ },
+ "k1128": {
+  "es": "Recuerda un momento en que te acercaste a ",
+  "pt": "Lembre um momento em que você se aproximou de "
+ },
+ "k1129": {
+  "es": "¿qué necesitas mejorar a nivel social?",
+  "pt": "o que você precisa melhorar no nível social?"
+ },
+ "k1130": {
+  "es": "¿qué necesitas mejorar a nivel emocional?",
+  "pt": "o que você precisa melhorar no nível emocional?"
+ },
+ "k1131": {
+  "es": "¿qué necesitas mejorar a nivel racional?",
+  "pt": "o que você precisa melhorar no nível racional?"
+ },
+ "k1132": {
+  "es": "¿qué necesitas mejorar a nivel corporal?",
+  "pt": "o que você precisa melhorar no nível corporal?"
  }
 }
