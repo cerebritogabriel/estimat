@@ -4546,7 +4546,7 @@ document.addEventListener('click',function(e){var t=e.target.closest&&e.target.c
   if(t.hasAttribute('data-gcidclr')){try{localStorage.removeItem('estimat.gcid');}catch(x){} SYTOK=null; render(); return;}
   if(t.hasAttribute('data-syncoff')){try{localStorage.setItem('estimat.sync','0');}catch(x){} syMsg(''); render(); return;}
   try{localStorage.setItem('estimat.sync','1');}catch(x){} if(!syOn()) return; if(t.hasAttribute('data-symenu')){t.textContent='↻ '+(PTL?'Sincronizando…':'Sincronizando…'); syRun(true); return;} var b=document.querySelector('[data-sync]'); if(b) b.textContent=PTL?'Sincronizar agora':'Sincronizar ahora'; syRun(true);});
-setTimeout(function(){try{var o=refO(); if((S.refo||[]).length<o.length){S.refo=o; save();}}catch(x){} if(syOn()) syRun(false);},2500);
+setTimeout(function(){try{var A=S.activity; if(A&&A.id&&!A.bet&&!A.touchedPron&&recById(A.id)){A.id='a'+Date.now().toString(36); save(); render();}}catch(x){} try{var o=refO(); if((S.refo||[]).length<o.length){S.refo=o; save();}}catch(x){} if(syOn()) syRun(false);},2500);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&syOn()&&Date.now()-SY.last>60000) syRun(false);});
 function mergeData(o){
     var N=sane(o), have={}, add=0, emp=function(v){return v==null||v===''||(typeof v==='object'&&!Array.isArray(v)&&!Object.keys(v).some(function(k){var x=v[k];return x!=null&&x!==''&&!(typeof x==='object'&&!Object.keys(x).length);}));};
@@ -4557,6 +4557,7 @@ function mergeData(o){
     (N.refo||[]).forEach(function(k){S.refo=S.refo||[]; if(S.refo.indexOf(k)<0){S.refo.push(k); gadd++;}});
     Object.keys(N).forEach(function(k){if(k!=='records'&&k!=='goals'&&k!=='areaT'&&k!=='activity'&&k!=='lastBackup'&&emp(S[k])&&!emp(N[k])) S[k]=N[k];});
     if(!actHas(S.activity)&&actHas(N.activity)) S.activity=N.activity;
+    if(S.activity&&!S.activity.bet&&S.activity.id&&have[S.activity.id]){if(N.activity&&N.activity.id===S.activity.id&&N.activity.bet) S.activity=N.activity; else if(!S.activity.touchedPron){S.activity.id='a'+Date.now().toString(36); upd++;}}
     S=sane(S); return add+upd+gadd+gupd;}
 function importText(txt){
   try{var o=JSON.parse(txt); if(!o||typeof o!=='object'||Array.isArray(o)) throw new Error('forma');
