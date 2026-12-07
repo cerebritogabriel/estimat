@@ -4568,16 +4568,16 @@
   "pt": "esperamos coisas simples…"
  },
  "k1145": {
-  "es": "Organiza tus expectativas,",
-  "pt": "Organize suas expectativas,"
+  "es": "Organizando tus expectativas,",
+  "pt": "Organizando suas expectativas,"
  },
  "k1146": {
-  "es": "estima pasos más claros,",
-  "pt": "estime passos mais claros,"
+  "es": "estimando pasos más claros,",
+  "pt": "estimando passos mais claros,"
  },
  "k1147": {
-  "es": "ajusta lo que estimas.",
-  "pt": "ajuste o que você estima."
+  "es": "ajustando lo que estimas.",
+  "pt": "ajustando o que você estima."
  },
  "k1148": {
   "es": "fluye con más bienestar.",
@@ -4610,5 +4610,9 @@
  "k1155": {
   "es": "Estimar y actuar",
   "pt": "Estimar e agir"
+ },
+ "k1156": {
+  "es": "Mapa de",
+  "pt": "Mapa do"
  }
 }
