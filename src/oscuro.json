@@ -1,5 +1,5 @@
 {
- "head": "<style>img[src^=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATEAAAEv\"]{filter:invert(1);mix-blend-mode:screen!important}</style><script>window.ESTD=1</script><meta name=\"theme-color\" content=\"#0f1f27\">",
+ "head": "<meta name=\"color-scheme\" content=\"only dark\"><style>img[src^=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATEAAAEv\"]{filter:invert(1);mix-blend-mode:screen!important}</style><script>window.ESTD=1</script><meta name=\"theme-color\" content=\"#0f1f27\">",
  "colores": {
   "#f8f4ee": "#0f1f27",
   "#ece5da": "#0a161c",
