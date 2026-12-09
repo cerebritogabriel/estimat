@@ -1092,8 +1092,8 @@
   "pt": "A satisfação acumulada soma, dia a dia, sua satisfação média. Cada ação conta pela sua duração. O resto do dia recebe a nota do seu período, ou sua média geral se não houver. Não compare seu número com o de outras pessoas"
  },
  "k0275": {
-  "es": "nivel libera nuevas funciones.</b> Nivel 2: eliges metas de tu mapa al actuar y en el resultado. Se abre el afecto: cómo te sientes al actuar y en el resultado, con Neutro, Media y sus números. Nivel 3: rutinas de acción que llevas a tu calendario. En el afecto, barras para afinar, el nombre de la emoción y la opción «Empezar por el nivel». Nivel 4: metas con plazo. Nivel 5: resultado automático, próximamente",
-  "pt": "nível libera novas funções.</b> Nível 2: você escolhe metas do seu mapa ao agir e no resultado. Abre-se o afeto: como você se sente ao agir e no resultado, com Neutro, Média e seus números. Nível 3: rotinas de ação que você leva ao seu calendário. No afeto, barras para afinar, o nome da emoção e a opção «Começar pelo nível». Nível 4: metas com prazo. Nível 5: resultado automático, em breve"
+  "es": "nivel libera nuevas funciones.</b> Nivel 2: eliges metas de tu mapa al actuar y en el resultado. Se abre el afecto: cómo te sientes al actuar y en el resultado, con Neutro, Media y sus números. Nivel 3: rutinas de acción que llevas a tu calendario. En el afecto, barras para afinar, el nombre de la emoción y la opción «Empezar por el nivel». Nivel 4: metas con plazo. Nivel 5: fotos de quien te inspira en las 8 metas principales; al invertir y en el retorno ves con quién trabajas",
+  "pt": "nível libera novas funções.</b> Nível 2: você escolhe metas do seu mapa ao agir e no resultado. Abre-se o afeto: como você se sente ao agir e no resultado, com Neutro, Média e seus números. Nível 3: rotinas de ação que você leva ao seu calendário. No afeto, barras para afinar, o nome da emoção e a opção «Começar pelo nível». Nível 4: metas com prazo. Nível 5: fotos de quem te inspira nas 8 metas principais; ao investir e no retorno você vê com quem trabalha"
  },
  "k0276": {
   "es": "Volver al inicio",
@@ -1444,12 +1444,12 @@
   "pt": "Em que nível você sente?',fi:'Que tipo?',em:'Qual é?',mo:'Algo mais específico?',at:'Veio de um atalho?',no:'Não',just:'É ',just2:', só isso',imita:'Imita: ',from:'Apoia-se em: ',up:'Sobe de nível: ',via:'atalho',kz:'Kurzban: ',src:'Funções: hipóteses evolutivas, resumo nosso.',srcq:'Ver fontes',srcl:'Fonte',clr:'Apagar afeto"
  },
  "k0363": {
-  "es": "Ya ganaste',t:'Próximo nivel',l:[['Nivel 2','Elegir metas de tu mapa al actuar y al evaluar el resultado. Se abre el afecto: cómo te sientes, con Neutro, Media y sus números.','Se libera al completar tu mapa y hacer una acción.'],['Nivel 3','Rutinas de acción que llevas a tu calendario. En el afecto: barras, nombres de emociones y «Empezar por el nivel».','Ya planeadas: solo registras el resultado. Se libera al completar el nivel 2.'],['Nivel 4','Metas con plazo: les pones fecha y las cumples a tiempo.','Se libera con 3 misiones: 30 resultados confirmados, 10 con la emoción nombrada en los 4 niveles y 3 fuentes leídas",
-  "pt": "Você já ganhou',t:'Próximo nível',l:[['Nível 2','Escolher metas do seu mapa ao agir e ao avaliar o resultado. Abre-se o afeto: como você se sente, com Neutro, Média e seus números.','É liberado ao completar seu mapa e fazer uma ação.'],['Nível 3','Rotinas de ação que você leva ao seu calendário. No afeto: barras, nomes de emoções e «Começar pelo nível».','Já planejadas: você só registra o resultado. É liberado ao completar o nível 2.'],['Nível 4','Metas com prazo: você põe data e as cumpre a tempo.','Libera com 3 missões: 30 resultados confirmados, 10 com a emoção nomeada nos 4 níveis e 3 fontes lidas"
+  "es": "Ya ganaste',t:'Próximo nivel',l:[['Nivel 2','Elegir metas de tu mapa al actuar y al evaluar el resultado. Se abre el afecto: cómo te sientes, con Neutro, Media y sus números.','Se libera al completar tu mapa y hacer una acción.'],['Nivel 3','Rutinas de acción que llevas a tu calendario. En el afecto: barras, nombres de emociones y «Empezar por el nivel».','Cada vez estimas de nuevo y comparas con lo que pasó. Se libera al completar el nivel 2.'],['Nivel 4','Metas con plazo: les pones fecha y las cumples a tiempo.','Se libera con 3 misiones: 30 resultados confirmados, 10 con la emoción nombrada en los 4 niveles y 3 fuentes leídas",
+  "pt": "Você já ganhou',t:'Próximo nível',l:[['Nível 2','Escolher metas do seu mapa ao agir e ao avaliar o resultado. Abre-se o afeto: como você se sente, com Neutro, Média e seus números.','É liberado ao completar seu mapa e fazer uma ação.'],['Nível 3','Rotinas de ação que você leva ao seu calendário. No afeto: barras, nomes de emoções e «Começar pelo nível».','Cada vez você estima de novo e compara com o que aconteceu. É liberado ao completar o nível 2.'],['Nível 4','Metas com prazo: você põe data e as cumpre a tempo.','Libera com 3 missões: 30 resultados confirmados, 10 com a emoção nomeada nos 4 níveis e 3 fontes lidas"
  },
  "k0364": {
-  "es": "Rutinas',i:'Nivel 3: convierte una acción en rutina. Ya está planeada: solo registras el resultado.',nw:'Nueva rutina',pick:'Elige una acción',days:['D','L','M','X','J','V','S'],hr:'Hora',save:'Guardar rutina',cancel:'Cancelar',ret:'Estimar',gc:'Google',ics:'Calendario .ics',del:'Quitar',today:'hoy',done:'Hecho hoy',none:'Primero haz una acción",
-  "pt": "Rotinas',i:'Nível 3: transforme uma ação em rotina. Já está planejada: você só registra o resultado.',nw:'Nova rotina',pick:'Escolha uma ação',days:['D','S','T','Q','Q','S','S'],hr:'Hora',save:'Salvar rotina',cancel:'Cancelar',ret:'Estimar',gc:'Google',ics:'Calendário .ics',del:'Remover',today:'hoje',done:'Feito hoje',none:'Primeiro invista em uma ação"
+  "es": "Rutinas',i:'Nivel 3: convierte una acción en rutina. Cada repetición empieza por estimar.',nw:'Nueva rutina',pick:'Elige una acción',days:['D','L','M','X','J','V','S'],hr:'Hora',save:'Guardar rutina',cancel:'Cancelar',ret:'Estimar',gc:'Google',ics:'Calendario .ics',del:'Quitar',today:'hoy',done:'Hecho hoy',none:'Primero haz una acción",
+  "pt": "Rotinas',i:'Nível 3: transforme uma ação em rotina. Cada repetição começa por estimar.',nw:'Nova rotina',pick:'Escolha uma ação',days:['D','S','T','Q','Q','S','S'],hr:'Hora',save:'Salvar rotina',cancel:'Cancelar',ret:'Estimar',gc:'Google',ics:'Calendário .ics',del:'Remover',today:'hoje',done:'Feito hoje',none:'Primeiro invista em uma ação"
  },
  "k0365": {
   "es": "Calendario',p:'Cómo llevar tus rutinas al calendario (nivel 3).',o:['Archivo .ics','Google Calendar",
@@ -4614,5 +4614,21 @@
  "k1156": {
   "es": "Mapa de",
   "pt": "Mapa do"
+ },
+ "k1157": {
+  "es": "Trabajar en compañía",
+  "pt": "Trabalhar em companhia"
+ },
+ "k1158": {
+  "es": "Es como subir una montaña con un compañero de cordada: no te juzga, sube contigo. En los experimentos de Carr y Walton, a personas que trabajaban solas les hicieron sentir que lo hacían «juntas» con otras. Persistieron más en la tarea y la disfrutaron más que quienes se sentían solas. Lockwood y Kunda vieron que una persona admirada inspira cuando su logro parece alcanzable para uno, y desanima cuando parece inalcanzable.",
+  "pt": "É como subir uma montanha com um companheiro de cordada: ele não te julga, sobe com você. Nos experimentos de Carr e Walton, pessoas que trabalhavam sozinhas foram levadas a sentir que faziam isso «juntas» com outras. Persistiram mais na tarefa e a aproveitaram mais do que quem se sentia sozinho. Lockwood e Kunda viram que uma pessoa admirada inspira quando a conquista dela parece alcançável para você, e desanima quando parece inalcançável."
+ },
+ "k1159": {
+  "es": "Por eso puedes poner una foto en cada una de las 8 metas principales, y al invertir y en el retorno ves con quién trabajas. Ayuda más alguien con quien te imaginas haciendo la meta, cuyo camino sientes posible, que un juez que te mira desde arriba. Si quieres saber si te sesga, alterna semanas con y sin fotos y compara cuánto se desvían tus predicciones.",
+  "pt": "Por isso você pode pôr uma foto em cada uma das 8 metas principais, e ao investir e no retorno vê com quem trabalha. Ajuda mais alguém com quem você se imagina fazendo a meta, cujo caminho você sente possível, do que um juiz que te olha de cima. Se quiser saber se isso te enviesa, alterne semanas com e sem fotos e compare o quanto suas previsões se desviam."
+ },
+ "k1160": {
+  "es": "Experimentos de laboratorio con efectos moderados. Que una foto funcione igual que esas señales de trabajo en equipo es una inferencia nuestra; que no sesgue las predicciones no está probado.",
+  "pt": "Experimentos de laboratório com efeitos moderados. Que uma foto funcione como esses sinais de trabalho em equipe é uma inferência nossa; que não enviese as previsões não está provado."
  }
 }
