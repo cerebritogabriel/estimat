@@ -1937,7 +1937,7 @@
  },
  "k0486": {
   "es": "eso el plan pide un obstáculo y qué harás frente a él",
-  "pt": "isso o plano pede um obstáculo e o que você fará diante dele"
+  "pt": "isso o plano pede um obstáculo e o que você fará diante dele, e Resultado pergunta quanto você cumpriu: para ver essa lacuna nos seus próprios dados"
  },
  "k0487": {
   "es": "juntó estudios que medían intención y conducta. La intención explicó cerca de un tercio de lo que se hizo. Gollwitzer y Sheeran mostraron que los planes «si… entonces» aumentan el cumplimiento",
@@ -2200,8 +2200,8 @@
   "pt": "Pense no que realizar para ficar mais satisfeito.',c:'Pense no que conquistar para ficar mais satisfeito.',o:'Pense no que oferecer para ficar mais satisfeito"
  },
  "k0552": {
-  "es": "Estima tu acción',intro:'Introducción a actuar',af:'1. Afecto y emoción al iniciar',meta:'2. ¿En qué meta actúas?',meta0:'2. ¿En qué actúas?',pick:'Elegir en el mapa',flu:'2.1 Intención de flujo',niv:'2.2 Nivel de meta',per:'3. Tiempo',perq:'¿Por cuánto tiempo quieres mantener el enfoque de esta acción? Al registrar el resultado, se resta el tiempo de otras acciones que se superpusieron y ya tienen resultado.',perTip:'¿Por qué importa el tiempo?',perTx1:'Solemos calcular mal cuánto tarda algo. Casi siempre creemos que será más rápido. Se llama falacia de planificación: calcular de menos.',perTx2:'Elegir el tiempo te obliga a pensarlo. Después, en Resultado, puedes comparar lo previsto con lo real.',inv:'4. Esfuerzo y satisfacción esperados',plan:'5. Plan',esp:'6. Especificaciones',espT:'Título',espPh:'Título: 2 o 3 palabras',espAuto:'Automático: ',espN:'Especificación (opcional)',note:'Completa lo que quieras. El tiempo es obligatorio.',fm:'Mapear',fi:'Actuar',fr:'Resultado',conf:'Confirmar acción',confd:'Ver Resultado',miss:'Falta: ',mMeta:'meta',mPer:'tiempo',mInv:'recipientes',ok:'Acción confirmada · ',closes:'cierra en ',atEnd:'evalúa al terminar',bay:'¿Cómo se mezcla tu predicción?',lastN:'La última vez escribiste:',pdq:'¿Cuánto tiempo por día planeas dedicarle?',opt:'(opcional)',pday:'por día',draft:'Borrador guardado',reset:'Reiniciar',afq:'Sobre el afecto',afr:'Si cambias una respuesta, las siguientes se rehacen.',prev:'Pantalla anterior',next:'Pantalla siguiente",
-  "pt": "Estime sua ação',intro:'Introdução a agir',af:'1. Afeto e emoção ao iniciar',meta:'2. Em que meta você age?',meta0:'2. Em que você age?',pick:'Escolher no mapa',flu:'2.1 Intenção de fluxo',niv:'2.2 Nível de meta',per:'3. Tempo',perq:'Por quanto tempo você quer manter o foco desta ação? Ao registrar o resultado, desconta-se o tempo de outras ações que se sobrepuseram e já têm resultado.',perTip:'Por que o tempo importa?',perTx1:'Costumamos calcular mal quanto algo demora. Quase sempre achamos que será mais rápido. Isso se chama falácia do planejamento: calcular de menos.',perTx2:'Escolher o tempo obriga você a pensar nisso. Depois, em Resultado, você pode comparar o previsto com o real.',inv:'4. Esforço e satisfação esperados',plan:'5. Plano',esp:'6. Especificações',espT:'Título',espPh:'Título: 2 ou 3 palavras',espAuto:'Automático: ',espN:'Especificação (opcional)',note:'Complete o que quiser. O tempo é obrigatório.',fm:'Mapear',fi:'Agir',fr:'Resultado',conf:'Confirmar ação',confd:'Ver Resultado',miss:'Falta: ',mMeta:'meta',mPer:'tempo',mInv:'recipientes',ok:'Ação confirmada · ',closes:'fecha em ',atEnd:'avalie ao terminar',bay:'Como sua previsão se mistura?',lastN:'Da última vez você escreveu:',pdq:'Quanto tempo por dia você planeja dedicar?',opt:'(opcional)',pday:'por dia',draft:'Rascunho salvo',reset:'Reiniciar',afq:'Sobre o afeto',afr:'Se você mudar uma resposta, as seguintes são refeitas.',prev:'Tela anterior',next:'Próxima tela"
+  "es": "Estima tu acción',intro:'Introducción a actuar',af:'1. Afecto',meta:'2. ¿En qué meta actúas?',meta0:'2. ¿En qué actúas?',pick:'Elegir en el mapa',flu:'2.1 Intención de flujo',niv:'2.2 Nivel de meta',per:'3. Tiempo',perq:'¿Por cuánto tiempo quieres mantener el enfoque de esta acción? Al registrar el resultado, se resta el tiempo de otras acciones que se superpusieron y ya tienen resultado.',perTip:'¿Por qué importa el tiempo?',perTx1:'Solemos calcular mal cuánto tarda algo. Casi siempre creemos que será más rápido. Se llama falacia de planificación: calcular de menos.',perTx2:'Elegir el tiempo te obliga a pensarlo. Después, en Resultado, puedes comparar lo previsto con lo real.',inv:'4. Esfuerzo y satisfacción',plan:'5. Plan',esp:'6. Especificaciones',espT:'Título',espPh:'Título: 2 o 3 palabras',espAuto:'Automático: ',espN:'Especificación (opcional)',note:'Completa lo que quieras. El tiempo es obligatorio.',fm:'Mapear',fi:'Actuar',fr:'Resultado',conf:'Confirmar acción',confd:'Ver Resultado',miss:'Falta: ',mMeta:'meta',mPer:'tiempo',mInv:'recipientes',ok:'Acción confirmada · ',closes:'cierra en ',atEnd:'evalúa al terminar',bay:'¿Cómo se mezcla tu predicción?',lastN:'La última vez escribiste:',pdq:'¿Cuánto tiempo por día planeas dedicarle?',opt:'(opcional)',pday:'por día',draft:'Borrador guardado',reset:'Reiniciar',afq:'Sobre el afecto',afr:'Si cambias una respuesta, las siguientes se rehacen.',prev:'Pantalla anterior',next:'Pantalla siguiente",
+  "pt": "Estime sua ação',intro:'Introdução a agir',af:'1. Afeto',meta:'2. Em que meta você age?',meta0:'2. Em que você age?',pick:'Escolher no mapa',flu:'2.1 Intenção de fluxo',niv:'2.2 Nível de meta',per:'3. Tempo',perq:'Por quanto tempo você quer manter o foco desta ação? Ao registrar o resultado, desconta-se o tempo de outras ações que se sobrepuseram e já têm resultado.',perTip:'Por que o tempo importa?',perTx1:'Costumamos calcular mal quanto algo demora. Quase sempre achamos que será mais rápido. Isso se chama falácia do planejamento: calcular de menos.',perTx2:'Escolher o tempo obriga você a pensar nisso. Depois, em Resultado, você pode comparar o previsto com o real.',inv:'4. Esforço e satisfação',plan:'5. Plano',esp:'6. Especificações',espT:'Título',espPh:'Título: 2 ou 3 palavras',espAuto:'Automático: ',espN:'Especificação (opcional)',note:'Complete o que quiser. O tempo é obrigatório.',fm:'Mapear',fi:'Agir',fr:'Resultado',conf:'Confirmar ação',confd:'Ver Resultado',miss:'Falta: ',mMeta:'meta',mPer:'tempo',mInv:'recipientes',ok:'Ação confirmada · ',closes:'fecha em ',atEnd:'avalie ao terminar',bay:'Como sua previsão se mistura?',lastN:'Da última vez você escreveu:',pdq:'Quanto tempo por dia você planeja dedicar?',opt:'(opcional)',pday:'por dia',draft:'Rascunho salvo',reset:'Reiniciar',afq:'Sobre o afeto',afr:'Se você mudar uma resposta, as seguintes são refeitas.',prev:'Tela anterior',next:'Próxima tela"
  },
  "k0553": {
   "es": "en '+PERN[c]:'al",
@@ -2408,8 +2408,8 @@
   "pt": "Ainda sem previsão. Você pode marcá-la em Agir"
  },
  "k0604": {
-  "es": "Al confirmar, se guarda en tus registros. Después de hacer la acción, vuelve a",
-  "pt": "Ao confirmar, fica salvo nos seus registros. Depois de fazer a ação, volte ao"
+  "es": "Estimación guardada: puedes volver a editarla. Al confirmar, pasa a tus registros. Después de hacer la acción, vuelve a",
+  "pt": "Estimativa salva: você pode voltar a editá-la. Ao confirmar, passa para os seus registros. Depois de fazer a ação, volte ao"
  },
  "k0605": {
   "es": "Esfuerzo','#4c9bb3'],['s','Satisfacción",
@@ -3216,8 +3216,8 @@
   "pt": "O cansaço mental como custo de oportunidade"
  },
  "k0806": {
-  "es": "Proponen que el cansancio mental no es combustible que se gasta. Es una señal de que seguir con la tarea cuesta más que la mejor alternativa.",
-  "pt": "Propõem que o cansaço mental não é combustível que se gasta. É um sinal de que continuar na tarefa custa mais do que a melhor alternativa."
+  "es": "Es como el taxímetro de un taxi: no mide la nafta que queda, mide cuánto te cuesta seguir en ese viaje en vez de tomar otro. Proponen que el cansancio mental no es combustible que se gasta. Es una señal de que seguir con la tarea cuesta más que la mejor alternativa.",
+  "pt": "É como o taxímetro de um táxi: não mede a gasolina que resta, mede quanto custa seguir nessa corrida em vez de pegar outra. Propõem que o cansaço mental não é combustível que se gasta. É um sinal de que continuar na tarefa custa mais do que a melhor alternativa."
  },
  "k0807": {
   "es": "Por eso el cansancio mental está en el nivel Racional, junto al esfuerzo y el aburrimiento.",
@@ -3232,8 +3232,8 @@
   "pt": "Respirar devagar reduz o estresse"
  },
  "k0810": {
-  "es": "Metaanálisis de ensayos aleatorizados: el trabajo con la respiración bajó el estrés frente a controles (g = −0,35), con efectos parecidos en ansiedad y depresión.",
-  "pt": "Metanálise de ensaios randomizados: o trabalho com a respiração reduziu o estresse frente a controles (g = −0,35), com efeitos parecidos em ansiedade e depressão."
+  "es": "Es como el freno de mano del cuerpo: respirar lento le avisa al sistema nervioso que puede bajar la velocidad. Metaanálisis de ensayos aleatorizados: el trabajo con la respiración bajó el estrés frente a controles (g = −0,35), con efectos parecidos en ansiedad y depresión.",
+  "pt": "É como o freio de mão do corpo: respirar devagar avisa ao sistema nervoso que pode reduzir a velocidade. Metanálise de ensaios randomizados: o trabalho com a respiração reduziu o estresse frente a controles (g = −0,35), com efeitos parecidos em ansiedade e depressão."
  },
  "k0811": {
   "es": "Por eso, ante la falta de aire, el «Úsala» propone respirar lento.",
@@ -3248,8 +3248,8 @@
   "pt": "A fome deixa mais impaciente"
  },
  "k0814": {
-  "es": "Con hambre, las personas eligieron más premios chicos e inmediatos, sobre todo de comida, y en parte también de dinero.",
-  "pt": "Com fome, as pessoas escolheram mais prêmios pequenos e imediatos, sobretudo de comida, e em parte também de dinheiro."
+  "es": "Es como ir al supermercado con hambre: el carrito se llena de lo que se come ya. Con hambre, las personas eligieron más premios chicos e inmediatos, sobre todo de comida, y en parte también de dinero.",
+  "pt": "É como ir ao mercado com fome: o carrinho se enche do que dá para comer já. Com fome, as pessoas escolheram mais prêmios pequenos e imediatos, sobretudo de comida, e em parte também de dinheiro."
  },
  "k0815": {
   "es": "Por eso el «Cuidado» del hambre habla de elegir lo inmediato.",
@@ -3264,8 +3264,8 @@
   "pt": "Comer atento"
  },
  "k0818": {
-  "es": "Metaanálisis de 24 experimentos: comer distraído aumentó lo que se come en el momento y aún más en la comida siguiente; recordar la comida anterior lo redujo.",
-  "pt": "Metanálise de 24 experimentos: comer distraído aumentou o que se come no momento e ainda mais na refeição seguinte; lembrar a refeição anterior reduziu."
+  "es": "Es como cargar nafta sin mirar el surtidor: no sabes cuánto entró y después cargas de nuevo. Metaanálisis de 24 experimentos: comer distraído aumentó lo que se come en el momento y aún más en la comida siguiente; recordar la comida anterior lo redujo.",
+  "pt": "É como abastecer sem olhar a bomba: você não sabe quanto entrou e depois abastece de novo. Metanálise de 24 experimentos: comer distraído aumentou o que se come no momento e ainda mais na refeição seguinte; lembrar a refeição anterior reduziu."
  },
  "k0819": {
   "es": "Por eso, con «Lleno», el «Úsala» propone parar y registrar cuánto alcanzó.",
@@ -3280,8 +3280,8 @@
   "pt": "A desidratação reduz a atenção"
  },
  "k0822": {
-  "es": "Metaanálisis de 33 estudios: las fallas más claras empiezan cerca del 2 % de pérdida de peso por líquido, sobre todo en atención y funciones complejas.",
-  "pt": "Metanálise de 33 estudos: as falhas mais claras começam perto de 2 % de perda de peso por líquido, sobretudo em atenção e funções complexas."
+  "es": "Es como una planta sin riego: antes de secarse, se le caen las hojas más finas; en ti, lo primero que cae es la atención. Metaanálisis de 33 estudios: las fallas más claras empiezan cerca del 2 % de pérdida de peso por líquido, sobre todo en atención y funciones complejas.",
+  "pt": "É como uma planta sem rega: antes de secar, caem as folhas mais finas; em você, a primeira coisa que cai é a atenção. Metanálise de 33 estudos: as falhas mais claras começam perto de 2 % de perda de peso por líquido, sobretudo em atenção e funções complexas."
  },
  "k0823": {
   "es": "Por eso el «Úsala» de la sed habla de la atención.",
@@ -3296,8 +3296,8 @@
   "pt": "Dormir pouco e as emoções"
  },
  "k0826": {
-  "es": "Metaanálisis preregistrado de 154 estudios: dormir menos bajó el afecto positivo y subió la ansiedad; los resultados sobre el afecto negativo fueron mixtos.",
-  "pt": "Metanálise pré-registrada de 154 estudos: dormir menos reduziu o afeto positivo e aumentou a ansiedade; os resultados sobre o afeto negativo foram mistos."
+  "es": "Es como un celular con poca batería: baja el brillo de lo bueno y suenan más las alarmas. Metaanálisis preregistrado de 154 estudios: dormir menos bajó el afecto positivo y subió la ansiedad; los resultados sobre el afecto negativo fueron mixtos.",
+  "pt": "É como um celular com pouca bateria: diminui o brilho do que é bom e os alarmes tocam mais. Metanálise pré-registrada de 154 estudos: dormir menos reduziu o afeto positivo e aumentou a ansiedade; os resultados sobre o afeto negativo foram mistos."
  },
  "k0827": {
   "es": "Por eso el «Cuidado» del sueño habla del ánimo bueno y la ansiedad.",
@@ -3312,8 +3312,8 @@
   "pt": "Aversão ao sabor"
  },
  "k0830": {
-  "es": "Basta una sola vez de comida seguida de malestar para evitar ese sabor, aunque el malestar llegue horas después.",
-  "pt": "Basta uma única vez de comida seguida de mal-estar para evitar esse sabor, mesmo que o mal-estar chegue horas depois."
+  "es": "Es como un detector de humo que suena una sola vez y queda grabado: con una mala experiencia alcanza para evitar ese sabor. Basta una sola vez de comida seguida de malestar para evitar ese sabor, aunque el malestar llegue horas después.",
+  "pt": "É como um detector de fumaça que toca uma vez só e fica gravado: uma experiência ruim basta para evitar esse sabor. Basta uma única vez de comida seguida de mal-estar para evitar esse sabor, mesmo que o mal-estar chegue horas depois."
  },
  "k0831": {
   "es": "Por eso el «Cuidado» de la náusea avisa que puedes asociar algo inocente al malestar.",
@@ -3328,8 +3328,8 @@
   "pt": "Medo da dor e evitação"
  },
  "k0834": {
-  "es": "Metaanálisis de 335 estudios: el catastrofismo y el miedo al dolor se asocian, de forma mediana a grande, con más limitación, ansiedad y depresión.",
-  "pt": "Metanálise de 335 estudos: o catastrofismo e o medo da dor se associam, de forma média a grande, a mais limitação, ansiedade e depressão."
+  "es": "Es como esquivar un pozo que ya se tapó: el miedo al dolor te hace dar vueltas que achican tu camino. Metaanálisis de 335 estudios: el catastrofismo y el miedo al dolor se asocian, de forma mediana a grande, con más limitación, ansiedad y depresión.",
+  "pt": "É como desviar de um buraco que já foi tapado: o medo da dor te faz dar voltas que encolhem seu caminho. Metanálise de 335 estudos: o catastrofismo e o medo da dor se associam, de forma média a grande, a mais limitação, ansiedade e depressão."
  },
  "k0835": {
   "es": "Por eso el «Cuidado» del dolor habla de evitar de más.",
@@ -3344,8 +3344,8 @@
   "pt": "O nojo e os julgamentos morais"
  },
  "k0838": {
-  "es": "Metaanálisis: el asco ajeno al tema endurece un poco los juicios morales (d = 0,11); al corregir el sesgo de publicación, el efecto desaparece.",
-  "pt": "Metanálise: o nojo alheio ao tema endurece um pouco os julgamentos morais (d = 0,11); ao corrigir o viés de publicação, o efeito desaparece."
+  "es": "Es como juzgar un plato con olor a basura de fondo: se pensó que el asco contagiaba el juicio, pero el efecto resultó casi nulo. Metaanálisis: el asco ajeno al tema endurece un poco los juicios morales (d = 0,11); al corregir el sesgo de publicación, el efecto desaparece.",
+  "pt": "É como julgar um prato com cheiro de lixo ao fundo: pensou-se que o nojo contaminava o julgamento, mas o efeito ficou quase nulo. Metanálise: o nojo alheio ao tema endurece um pouco os julgamentos morais (d = 0,11); ao corrigir o viés de publicação, o efeito desaparece."
  },
  "k0839": {
   "es": "Por eso el «Cuidado» del asco dice que el efecto medido es chico.",
@@ -3376,8 +3376,8 @@
   "pt": "O ruído e o desempenho"
  },
  "k0846": {
-  "es": "Metaanálisis: el ruido empeora el rendimiento en varias tareas, más en las que piden atención y memoria; el tamaño depende del tipo de ruido y de tarea.",
-  "pt": "Metanálise: o ruído piora o desempenho em várias tarefas, mais nas que pedem atenção e memória; o tamanho depende do tipo de ruído e de tarefa."
+  "es": "Es como estudiar con la radio a todo volumen: para tareas simples molesta poco, para pensar y recordar molesta mucho. Metaanálisis: el ruido empeora el rendimiento en varias tareas, más en las que piden atención y memoria; el tamaño depende del tipo de ruido y de tarea.",
+  "pt": "É como estudar com o rádio no volume máximo: para tarefas simples atrapalha pouco, para pensar e lembrar atrapalha muito. Metanálise: o ruído piora o desempenho em várias tarefas, mais nas que pedem atenção e memória; o tamanho depende do tipo de ruído e de tarefa."
  },
  "k0847": {
   "es": "Por eso, ante la sobreestimulación, el «Úsala» propone bajar estímulos.",
@@ -3392,8 +3392,8 @@
   "pt": "Calor e irritação"
  },
  "k0850": {
-  "es": "En datos de campo, cada grado más se asoció con un poco más de violencia. En experimentos de laboratorio, el efecto del calor sobre la conducta fue poco confiable.",
-  "pt": "Em dados de campo, cada grau a mais se associou a um pouco mais de violência. Em experimentos de laboratório, o efeito do calor sobre a conduta foi pouco confiável."
+  "es": "Es como una olla a presión: el calor no crea el enojo, pero sube la presión de base. En datos de campo, cada grado más se asoció con un poco más de violencia. En experimentos de laboratorio, el efecto del calor sobre la conducta fue poco confiable.",
+  "pt": "É como uma panela de pressão: o calor não cria a raiva, mas aumenta a pressão de base. Em dados de campo, cada grau a mais se associou a um pouco mais de violência. Em experimentos de laboratório, o efeito do calor sobre a conduta foi pouco confiável."
  },
  "k0851": {
   "es": "Por eso el «Cuidado» del calor dice que el efecto es débil.",
@@ -3408,8 +3408,8 @@
   "pt": "Medo, raiva e risco"
  },
  "k0854": {
-  "es": "El estudio original encontró que el miedo hace ver los riesgos más grandes y el enojo, más chicos. Una réplica grande y preregistrada confirmó parte de esto, pero no todo.",
-  "pt": "O estudo original encontrou que o medo faz os riscos parecerem maiores e a raiva, menores. Uma réplica grande e pré-registrada confirmou parte disso, mas não tudo."
+  "es": "Es como mirar el camino con anteojos de distinto aumento: el miedo agranda los pozos y el enojo los achica. El estudio original encontró que el miedo hace ver los riesgos más grandes y el enojo, más chicos. Una réplica grande y preregistrada confirmó parte de esto, pero no todo.",
+  "pt": "É como olhar o caminho com óculos de grau diferente: o medo aumenta os buracos e a raiva os diminui. O estudo original encontrou que o medo faz os riscos parecerem maiores e a raiva, menores. Uma réplica grande e pré-registrada confirmou parte disso, mas não tudo."
  },
  "k0855": {
   "es": "Por eso el «Cuidado» del miedo habla de ver los riesgos más grandes.",
@@ -3424,8 +3424,8 @@
   "pt": "Ansiedade: probabilidade e evitação"
  },
  "k0858": {
-  "es": "Las personas con más ansiedad estiman más probables los hechos negativos. Evitar lo temido alivia al momento, pero mantiene la ansiedad.",
-  "pt": "As pessoas com mais ansiedade estimam como mais prováveis os fatos negativos. Evitar o temido alivia no momento, mas mantém a ansiedade."
+  "es": "Es como una alarma de auto muy sensible: suena por cualquier cosa, y si siempre te alejas, nunca aprendes que no pasaba nada. Las personas con más ansiedad estiman más probables los hechos negativos. Evitar lo temido alivia al momento, pero mantiene la ansiedad.",
+  "pt": "É como um alarme de carro muito sensível: dispara por qualquer coisa, e se você sempre se afasta, nunca aprende que não acontecia nada. As pessoas com mais ansiedade estimam como mais prováveis os fatos negativos. Evitar o temido alivia no momento, mas mantém a ansiedade."
  },
  "k0859": {
   "es": "Por eso el «Úsala» pregunta cuán probable es, y el «Cuidado» habla de evitar.",
@@ -3440,8 +3440,8 @@
   "pt": "Querer não é o mesmo que gostar"
  },
  "k0862": {
-  "es": "El cerebro tiene sistemas distintos para las ganas de algo y para el placer que da. Las ganas pueden crecer sin que crezca el placer.",
-  "pt": "O cérebro tem sistemas distintos para a vontade de algo e para o prazer que dá. A vontade pode crescer sem que cresça o prazer."
+  "es": "Es como el acelerador y el disfrute del viaje: puedes pisar cada vez más fuerte sin que el paseo te guste más. El cerebro tiene sistemas distintos para las ganas de algo y para el placer que da. Las ganas pueden crecer sin que crezca el placer.",
+  "pt": "É como o acelerador e o prazer da viagem: você pode pisar cada vez mais fundo sem que o passeio te agrade mais. O cérebro tem sistemas distintos para a vontade de algo e para o prazer que dá. A vontade pode crescer sem que cresça o prazer."
  },
  "k0863": {
   "es": "Por eso el «Cuidado» del placer sensorial dice que puedes repetir sin disfrutar más.",
@@ -3456,8 +3456,8 @@
   "pt": "O belo parece bom"
  },
  "k0866": {
-  "es": "Metaanálisis: las personas atractivas son juzgadas y tratadas mejor, y la gente coincide bastante en quién es atractivo.",
-  "pt": "Metanálise: as pessoas atraentes são julgadas e tratadas melhor, e as pessoas concordam bastante sobre quem é atraente."
+  "es": "Es como un buen envoltorio de regalo: hace pensar que lo de adentro también es bueno, aunque no lo sepas. Metaanálisis: las personas atractivas son juzgadas y tratadas mejor, y la gente coincide bastante en quién es atractivo.",
+  "pt": "É como um bom papel de presente: faz pensar que o que está dentro também é bom, mesmo sem você saber. Metanálise: as pessoas atraentes são julgadas e tratadas melhor, e as pessoas concordam bastante sobre quem é atraente."
  },
  "k0867": {
   "es": "Por eso el «Cuidado» del placer estético habla del efecto halo.",
@@ -3472,8 +3472,8 @@
   "pt": "Masoquismo benigno"
  },
  "k0870": {
-  "es": "Disfrutamos experiencias que el cuerpo lee como peligro, como el picante o el miedo en una película, cuando sabemos que estamos a salvo. Muchos prefieren el nivel justo debajo de lo intolerable.",
-  "pt": "Aproveitamos experiências que o corpo lê como perigo, como a pimenta ou o medo num filme, quando sabemos que estamos a salvo. Muitos preferem o nível logo abaixo do intolerável."
+  "es": "Es como una montaña rusa: el cuerpo grita peligro, pero sabes que el cinturón te sostiene, y eso lo vuelve divertido. Disfrutamos experiencias que el cuerpo lee como peligro, como el picante o el miedo en una película, cuando sabemos que estamos a salvo. Muchos prefieren el nivel justo debajo de lo intolerable.",
+  "pt": "É como uma montanha-russa: o corpo grita perigo, mas você sabe que o cinto te segura, e isso torna tudo divertido. Aproveitamos experiências que o corpo lê como perigo, como a pimenta ou o medo num filme, quando sabemos que estamos a salvo. Muitos preferem o nível logo abaixo do intolerável."
  },
  "k0871": {
   "es": "Por eso el picante es un dolor buscado, y el «Cuidado» habla de subir la dosis.",
@@ -3488,8 +3488,8 @@
   "pt": "O ânimo tinge o que você espera"
  },
  "k0874": {
-  "es": "557 estudiantes universitarios leyeron una noticia trágica, por ejemplo un apuñalamiento, y después estimaron cuántas muertes hay por año por varias causas. Estimaron más muertes por todas las causas, no solo por las parecidas: el apuñalamiento subió tanto la estimación de homicidios como la de desastres naturales.",
-  "pt": "557 estudantes universitários leram uma notícia trágica, por exemplo um esfaqueamento, e depois estimaram quantas mortes há por ano por várias causas. Estimaram mais mortes por todas as causas, não só pelas parecidas: o esfaqueamento aumentou tanto a estimativa de homicídios quanto a de desastres naturais."
+  "es": "Es como mirar todo con lentes de sol oscuros: no solo se oscurece lo triste, se oscurece todo el paisaje. 557 estudiantes universitarios leyeron una noticia trágica, por ejemplo un apuñalamiento, y después estimaron cuántas muertes hay por año por varias causas. Estimaron más muertes por todas las causas, no solo por las parecidas: el apuñalamiento subió tanto la estimación de homicidios como la de desastres naturales.",
+  "pt": "É como olhar tudo com óculos escuros: não escurece só o que é triste, escurece a paisagem inteira. 557 estudantes universitários leram uma notícia trágica, por exemplo um esfaqueamento, e depois estimaram quantas mortes há por ano por várias causas. Estimaram mais mortes por todas as causas, não só pelas parecidas: o esfaqueamento aumentou tanto a estimativa de homicídios quanto a de desastres naturais."
  },
  "k0875": {
   "es": "Por eso el «Cuidado» de la diversión dice que puedes predecir de más.",
@@ -3504,8 +3504,8 @@
   "pt": "O ciclo do prazer sexual"
  },
  "k0878": {
-  "es": "Revisión de imágenes cerebrales: el placer sexual sigue el mismo ciclo que otras recompensas, con fases de querer, gustar y saciedad.",
-  "pt": "Revisão de imagens cerebrais: o prazer sexual segue o mesmo ciclo de outras recompensas, com fases de querer, gostar e saciedade."
+  "es": "Es como una comida en tres tiempos: el apetito, el sabor y la saciedad; el placer sexual sigue el mismo menú. Revisión de imágenes cerebrales: el placer sexual sigue el mismo ciclo que otras recompensas, con fases de querer, gustar y saciedad.",
+  "pt": "É como uma refeição em três tempos: o apetite, o sabor e a saciedade; o prazer sexual segue o mesmo cardápio. Revisão de imagens cerebrais: o prazer sexual segue o mesmo ciclo de outras recompensas, com fases de querer, gostar e saciedade."
  },
  "k0879": {
   "es": "Por eso el «Cuidado» dice que su recompensa puede pesar más que otras metas.",
@@ -3520,8 +3520,8 @@
   "pt": "Fluxo e desempenho"
  },
  "k0882": {
-  "es": "Metaanálisis de 22 estudios en deporte y videojuegos: el flujo se asocia con mejor rendimiento (r = 0,31). Perder la noción del tiempo es uno de sus rasgos.",
-  "pt": "Metanálise de 22 estudos em esporte e videogames: o fluxo se associa a melhor desempenho (r = 0,31). Perder a noção do tempo é um de seus traços."
+  "es": "Es como surfear la ola justa: ni tan chica que aburre ni tan grande que tumba, y el reloj desaparece. Metaanálisis de 22 estudios en deporte y videojuegos: el flujo se asocia con mejor rendimiento (r = 0,31). Perder la noción del tiempo es uno de sus rasgos.",
+  "pt": "É como surfar a onda certa: nem tão pequena que entedia nem tão grande que derruba, e o relógio desaparece. Metanálise de 22 estudos em esporte e videogames: o fluxo se associa a melhor desempenho (r = 0,31). Perder a noção do tempo é um de seus traços."
  },
  "k0883": {
   "es": "Por eso el «Úsala» propone proteger el momento, y el «Cuidado» habla del tiempo y de otras metas.",
@@ -3536,8 +3536,8 @@
   "pt": "Por que nos entediamos"
  },
  "k0886": {
-  "es": "El aburrimiento aparece cuando la atención no engancha (la tarea es muy fácil o muy difícil) o cuando la tarea no tiene sentido para ti. Empuja a buscar otra meta.",
-  "pt": "O tédio aparece quando a atenção não engata (a tarefa é muito fácil ou muito difícil) ou quando a tarefa não tem sentido para você. Empurra a buscar outra meta."
+  "es": "Es como el ruido de una radio mal sintonizada: te avisa que esta estación no te da nada y te empuja a girar el dial. El aburrimiento aparece cuando la atención no engancha (la tarea es muy fácil o muy difícil) o cuando la tarea no tiene sentido para ti. Empuja a buscar otra meta.",
+  "pt": "É como o chiado de um rádio mal sintonizado: avisa que essa estação não te dá nada e te empurra a girar o dial. O tédio aparece quando a atenção não engata (a tarefa é muito fácil ou muito difícil) ou quando a tarefa não tem sentido para você. Empurra a buscar outra meta."
  },
  "k0887": {
   "es": "Por eso el «Úsala» pregunta qué tarea rendiría más.",
@@ -3552,8 +3552,8 @@
   "pt": "A curiosidade ajuda a lembrar"
  },
  "k0890": {
-  "es": "Con alta curiosidad, las personas recordaron mejor las respuestas, y también otras cosas que vieron mientras esperaban.",
-  "pt": "Com alta curiosidade, as pessoas lembraram melhor as respostas, e também outras coisas que viram enquanto esperavam."
+  "es": "Es como abrir la puerta de un cuarto: la curiosidad la abre, y entra la respuesta pero también lo que pasaba cerca. Con alta curiosidad, las personas recordaron mejor las respuestas, y también otras cosas que vieron mientras esperaban.",
+  "pt": "É como abrir a porta de um quarto: a curiosidade a abre, e entra a resposta mas também o que passava por perto. Com alta curiosidade, as pessoas lembraram melhor as respostas, e também outras coisas que viram enquanto esperavam."
  },
  "k0891": {
   "es": "Por eso el «Úsala» propone explorar con tu pregunta.",
@@ -3568,8 +3568,8 @@
   "pt": "Surpresa e erro de previsão"
  },
  "k0894": {
-  "es": "Cuando algo no sale como esperabas, el cerebro emite una señal de error que dirige la atención y ajusta lo que esperas la próxima vez.",
-  "pt": "Quando algo não sai como você esperava, o cérebro emite um sinal de erro que dirige a atenção e ajusta o que você espera da próxima vez."
+  "es": "Es como un GPS que recalcula: cuando el camino no es el esperado, suena una alerta y corrige el mapa. Cuando algo no sale como esperabas, el cerebro emite una señal de error que dirige la atención y ajusta lo que esperas la próxima vez.",
+  "pt": "É como um GPS que recalcula: quando o caminho não é o esperado, soa um alerta e corrige o mapa. Quando algo não sai como você esperava, o cérebro emite um sinal de erro que dirige a atenção e ajusta o que você espera da próxima vez."
  },
  "k0895": {
   "es": "Por eso el «Úsala» de la sorpresa propone actualizar tu predicción: es lo que hace la app ESTIMAT.",
@@ -3584,8 +3584,8 @@
   "pt": "Assombro e intenções invisíveis"
  },
  "k0898": {
-  "es": "En cinco estudios, el asombro bajó la tolerancia a la incertidumbre y aumentó la tendencia a ver intención en hechos al azar y a creer en lo sobrenatural.",
-  "pt": "Em cinco estudos, o assombro reduziu a tolerância à incerteza e aumentou a tendência a ver intenção em fatos ao acaso e a crer no sobrenatural."
+  "es": "Es como mirar un cielo lleno de estrellas y empezar a ver constelaciones: lo inmenso nos empuja a buscar figuras e intenciones. En cinco estudios, el asombro bajó la tolerancia a la incertidumbre y aumentó la tendencia a ver intención en hechos al azar y a creer en lo sobrenatural.",
+  "pt": "É como olhar um céu cheio de estrelas e começar a ver constelações: o imenso nos empurra a buscar figuras e intenções. Em cinco estudos, o assombro reduziu a tolerância à incerteza e aumentou a tendência a ver intenção em fatos ao acaso e a crer no sobrenatural."
  },
  "k0899": {
   "es": "Por eso el «Cuidado» del asombro habla de ver planes donde no los hay.",
@@ -3600,8 +3600,8 @@
   "pt": "A sensação de saber"
  },
  "k0902": {
-  "es": "La sensación de saber predice, mejor que el azar, si luego reconocerás la respuesta. Pero se basa en lo familiar de la pregunta y en pistas parciales, que a veces son falsas.",
-  "pt": "A sensação de saber prevê, melhor que o acaso, se depois você reconhecerá a resposta. Mas se baseia no familiar da pergunta e em pistas parciais, que às vezes são falsas."
+  "es": "Es como tener una palabra en la punta de la lengua: sientes que la sabes porque la pregunta te suena, aunque a veces esa pista engaña. La sensación de saber predice, mejor que el azar, si luego reconocerás la respuesta. Pero se basa en lo familiar de la pregunta y en pistas parciales, que a veces son falsas.",
+  "pt": "É como ter uma palavra na ponta da língua: você sente que sabe porque a pergunta soa familiar, embora às vezes essa pista engane. A sensação de saber prevê, melhor que o acaso, se depois você reconhecerá a resposta. Mas se baseia no familiar da pergunta e em pistas parciais, que às vezes são falsas."
  },
  "k0903": {
   "es": "Por eso el «Cuidado» dice que puede darte certeza falsa.",
@@ -3632,8 +3632,8 @@
   "pt": "A confusão que ensina"
  },
  "k0910": {
-  "es": "La confusión puede mejorar el aprendizaje si tiene que ver con el tema, la persona intenta resolverla y recibe ayuda. Si dura demasiado, pasa a frustración o abandono.",
-  "pt": "A confusão pode melhorar a aprendizagem se tem a ver com o tema, a pessoa tenta resolvê-la e recebe ajuda. Se dura demais, vira frustração ou abandono."
+  "es": "Es como una cuesta en la bici: si es la justa, te fortalece; si es demasiado larga, te bajas a caminar. La confusión puede mejorar el aprendizaje si tiene que ver con el tema, la persona intenta resolverla y recibe ayuda. Si dura demasiado, pasa a frustración o abandono.",
+  "pt": "É como uma subida de bicicleta: se é na medida, te fortalece; se é longa demais, você desce e empurra. A confusão pode melhorar a aprendizagem se tem a ver com o tema, a pessoa tenta resolvê-la e recebe ajuda. Se dura demais, vira frustração ou abandono."
  },
  "k0911": {
   "es": "Por eso el «Úsala» pregunta qué pieza falta, y el «Cuidado» habla de abandonar.",
@@ -3648,8 +3648,8 @@
   "pt": "O excesso de confiança"
  },
  "k0914": {
-  "es": "Hay tres formas de exceso de confianza: creer que lo hiciste mejor, creer que eres mejor que otros y estar demasiado seguro de tus estimaciones. La tercera es la más persistente.",
-  "pt": "Há três formas de excesso de confiança: acreditar que fez melhor, acreditar que é melhor que outros e estar seguro demais de suas estimativas. A terceira é a mais persistente."
+  "es": "Es como un reloj que adelanta siempre: no solo crees que llegaste mejor, también que tu hora es la exacta. Hay tres formas de exceso de confianza: creer que lo hiciste mejor, creer que eres mejor que otros y estar demasiado seguro de tus estimaciones. La tercera es la más persistente.",
+  "pt": "É como um relógio que sempre adianta: você não só acha que chegou melhor, também que a sua hora é a exata. Há três formas de excesso de confiança: acreditar que fez melhor, acreditar que é melhor que outros e estar seguro demais de suas estimativas. A terceira é a mais persistente."
  },
  "k0915": {
   "es": "Por eso el «Cuidado» dice que solemos sentirnos más seguros de lo que justifican nuestros aciertos. La «confianza» que registras en la app ESTIMAT lo pone a prueba.",
@@ -3664,8 +3664,8 @@
   "pt": "A ilusão de entender"
  },
  "k0918": {
-  "es": "La gente cree entender cómo funcionan las cosas, como un cierre o una bicicleta. Cuando intenta explicarlo paso a paso, baja su propia nota de comprensión.",
-  "pt": "As pessoas acham que entendem como as coisas funcionam, como um zíper ou uma bicicleta. Quando tentam explicar passo a passo, baixam a própria nota de compreensão."
+  "es": "Es como un mapa visto desde un avión: parece claro hasta que tienes que caminar calle por calle. La gente cree entender cómo funcionan las cosas, como un cierre o una bicicleta. Cuando intenta explicarlo paso a paso, baja su propia nota de comprensión.",
+  "pt": "É como um mapa visto de um avião: parece claro até você ter que andar rua por rua. As pessoas acham que entendem como as coisas funcionam, como um zíper ou uma bicicleta. Quando tentam explicar passo a passo, baixam a própria nota de compreensão."
  },
  "k0919": {
   "es": "Por eso el «Cuidado» propone explicarlo paso a paso.",
@@ -3680,8 +3680,8 @@
   "pt": "O que é a inspiração"
  },
  "k0922": {
-  "es": "La inspiración tiene tres rasgos: llega sin buscarla, muestra una posibilidad mejor y da ganas de llevarla a cabo.",
-  "pt": "A inspiração tem três traços: chega sem ser buscada, mostra uma possibilidade melhor e dá vontade de realizá-la."
+  "es": "Es como una ventana que se abre sola: no la buscaste, muestra un paisaje mejor y dan ganas de salir. La inspiración tiene tres rasgos: llega sin buscarla, muestra una posibilidad mejor y da ganas de llevarla a cabo.",
+  "pt": "É como uma janela que se abre sozinha: você não a procurou, mostra uma paisagem melhor e dá vontade de sair. A inspiração tem três traços: chega sem ser buscada, mostra uma possibilidade melhor e dá vontade de realizá-la."
  },
  "k0923": {
   "es": "Por eso el «Úsala» propone anotar la idea y dar un paso pequeño.",
@@ -3696,8 +3696,8 @@
   "pt": "Insistir no que não funciona"
  },
  "k0926": {
-  "es": "Metaanálisis de más de 160 estudios: lo que ya invertiste (tiempo, dinero) empuja a seguir con un rumbo que falla.",
-  "pt": "Metanálise de mais de 160 estudos: o que você já investiu (tempo, dinheiro) empurra a continuar num rumo que falha."
+  "es": "Es como seguir esperando un colectivo que no llega porque ya esperaste mucho: lo invertido no hace que llegue antes. Metaanálisis de más de 160 estudios: lo que ya invertiste (tiempo, dinero) empuja a seguir con un rumbo que falla.",
+  "pt": "É como continuar esperando um ônibus que não chega porque já esperou muito: o que você investiu não faz ele chegar antes. Metanálise de mais de 160 estudos: o que você já investiu (tempo, dinheiro) empurra a continuar num rumo que falha."
  },
  "k0927": {
   "es": "Por eso el «Cuidado» de la frustración habla de insistir en lo que no funciona.",
@@ -3712,8 +3712,8 @@
   "pt": "O inconcluso puxa você"
  },
  "k0930": {
-  "es": "Metaanálisis: las tareas interrumpidas no se recuerdan mejor (el famoso efecto Zeigarnik no se sostiene), pero sí hay una tendencia general a retomarlas.",
-  "pt": "Metanálise: as tarefas interrompidas não são lembradas melhor (o famoso efeito Zeigarnik não se sustenta), mas há uma tendência geral a retomá-las."
+  "es": "Es como una canción cortada a la mitad: no la recuerdas mejor, pero te quedan ganas de escucharla hasta el final. Metaanálisis: las tareas interrumpidas no se recuerdan mejor (el famoso efecto Zeigarnik no se sostiene), pero sí hay una tendencia general a retomarlas.",
+  "pt": "É como uma música cortada no meio: você não a lembra melhor, mas fica com vontade de ouvi-la até o fim. Metanálise: as tarefas interrompidas não são lembradas melhor (o famoso efeito Zeigarnik não se sustenta), mas há uma tendência geral a retomá-las."
  },
  "k0931": {
   "es": "Por eso el «Cuidado» del cierre dice que lo que dejas a medias sigue tirando de ti.",
@@ -4630,5 +4630,25 @@
  "k1160": {
   "es": "Experimentos de laboratorio con efectos moderados. Que una foto funcione igual que esas señales de trabajo en equipo es una inferencia nuestra; que no sesgue las predicciones no está probado.",
   "pt": "Experimentos de laboratório com efeitos moderados. Que uma foto funcione como esses sinais de trabalho em equipe é uma inferência nossa; que não enviese as previsões não está provado."
+ },
+ "k1161": {
+  "es": "Ganas de moverte y ganas de descansar",
+  "pt": "Vontade de se mexer e vontade de descansar"
+ },
+ "k1162": {
+  "es": "Stults-Kolehmainen y colegas (2020), Frontiers in Psychology.",
+  "pt": "Stults-Kolehmainen e colegas (2020), Frontiers in Psychology."
+ },
+ "k1163": {
+  "es": "Es como el hambre y la saciedad, pero del movimiento: el cuerpo mide cuánto te moviste y te empuja a moverte o a parar. Proponen que el deseo de moverse y el deseo de descansar son dos estados distintos, que se pueden sentir a la vez, y no los extremos de una misma escala.",
+  "pt": "É como a fome e a saciedade, mas do movimento: o corpo mede quanto você se mexeu e te empurra a se mexer ou a parar. Propõem que o desejo de se mexer e o desejo de descansar são dois estados distintos, que podem ser sentidos ao mesmo tempo, e não os extremos de uma mesma escala."
+ },
+ "k1164": {
+  "es": "Por eso «Ganas de moverte» y «Ganas de descansar» están en el nivel Corporal, como dos señales separadas.",
+  "pt": "Por isso «Vontade de se mexer» e «Vontade de descansar» estão no nível Corporal, como dois sinais separados."
+ },
+ "k1165": {
+  "es": "Es una propuesta teórica con medidas nuevas; la evidencia todavía es inicial.",
+  "pt": "É uma proposta teórica com medidas novas; a evidência ainda é inicial."
  }
 }
