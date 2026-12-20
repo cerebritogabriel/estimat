@@ -4448,8 +4448,8 @@
   "pt": "Toda necessidade traz uma expectativa. Às vezes, esperamos coisas simples…"
  },
  "k1114": {
-  "es": "Con muchas expectativas,<br>o con una difícil,<br>no es raro sentirse abrumado…",
-  "pt": "Com muitas expectativas,<br>ou com uma difícil,<br>não é estranho se sentir sobrecarregado…"
+  "es": "Con una expectativa muy difícil,<br>o con muchas,<br>no es raro sentirse abrumado…",
+  "pt": "Com uma expectativa muito difícil,<br>ou com muitas,<br>não é estranho se sentir sobrecarregado…"
  },
  "k1115": {
   "es": "Así, puedes ir comprendiendo qué te satisface más a largo plazo",
@@ -4528,8 +4528,8 @@
   "pt": "Convidamos você para um plano:"
  },
  "k1134": {
-  "es": "Con tus momentos atesorados, puedes compararlos de forma ordenada:",
-  "pt": "Com seus momentos entesourados, você pode compará-los de forma ordenada:"
+  "es": "Con tus momentos atesorados, puedes compararlos:",
+  "pt": "Com seus momentos entesourados, você pode compará-los:"
  },
  "k1135": {
   "es": "De a poco, puedes ir comprendiendo qué te satisface más a largo plazo",
@@ -4568,16 +4568,16 @@
   "pt": "esperamos coisas simples…"
  },
  "k1145": {
-  "es": "Organizando tus expectativas,",
-  "pt": "Organizando suas expectativas,"
+  "es": "Mapeando expectativas,",
+  "pt": "Mapeando expectativas,"
  },
  "k1146": {
   "es": "estimando pasos más claros,",
   "pt": "estimando passos mais claros,"
  },
  "k1147": {
-  "es": "ajustando lo que estimas.",
-  "pt": "ajustando o que você estima."
+  "es": "ajustando a tu realidad.",
+  "pt": "ajustando à sua realidade."
  },
  "k1148": {
   "es": "fluye con más bienestar.",
@@ -4612,8 +4612,8 @@
   "pt": "Estimar e agir"
  },
  "k1156": {
-  "es": "Mapa de",
-  "pt": "Mapa do"
+  "es": "Diario de",
+  "pt": "Diário de"
  },
  "k1157": {
   "es": "Trabajar en compañía",
@@ -4670,5 +4670,25 @@
  "k1170": {
   "es": "Son sobre todo estudios de encuesta. El tema está en debate y no hay una dosis segura establecida.",
   "pt": "São sobretudo estudos de pesquisa por questionário. O tema está em debate e não há uma dose segura estabelecida."
+ },
+ "k1171": {
+  "es": "Lo que sí se aprende: el control",
+  "pt": "O que se aprende de verdade: o controle"
+ },
+ "k1172": {
+  "es": "Maier y Seligman (2016), Psychological Review.",
+  "pt": "Maier e Seligman (2016), Psychological Review."
+ },
+ "k1173": {
+  "es": "Es como dos personas en dos ascensores con la misma alarma molesta: una tiene un botón que la apaga, la otra un botón que no hace nada. En los experimentos, una rata cortaba una descarga leve girando una rueda, y otra recibía las mismas descargas sin poder hacer nada. Después, en una caja de la que ambas podían escapar, la que tuvo control escapaba; la otra se quedaba quieta. En 1967 se pensó que esa pasividad se aprendía. Cincuenta años después, los mismos autores corrigieron su teoría: la descarga sin control enciende una alarma de serotonina en el tronco cerebral, y quedarse quieto es la respuesta de fábrica. Lo que se aprende es lo contrario, que sí hay control: la corteza prefrontal lo detecta y frena la alarma.",
+  "pt": "É como duas pessoas em dois elevadores com o mesmo alarme irritante: uma tem um botão que o desliga, a outra um botão que não faz nada. Nos experimentos, um rato cortava um choque leve girando uma roda, e outro recebia os mesmos choques sem poder fazer nada. Depois, numa caixa da qual os dois podiam escapar, o que teve controle escapava; o outro ficava parado. Em 1967 se pensou que essa passividade se aprendia. Cinquenta anos depois, os mesmos autores corrigiram sua teoria: o choque sem controle acende um alarme de serotonina no tronco cerebral, e ficar parado é a resposta de fábrica. O que se aprende é o contrário, que há controle: o córtex pré-frontal detecta isso e freia o alarme."
+ },
+ "k1174": {
+  "es": "Por eso el «Úsala» busca la parte que sí depende de ti, y el «Cuidado» propone un logro chico para volver a intentar.",
+  "pt": "Por isso o «Use-a» busca a parte que depende de você, e o «Cuidado» propõe uma conquista pequena para voltar a tentar."
+ },
+ "k1175": {
+  "es": "Basado sobre todo en experimentos con ratas y perros; en personas falta probarlo de forma directa.",
+  "pt": "Baseado sobretudo em experimentos com ratos e cães; em pessoas falta testar de forma direta."
  }
 }
