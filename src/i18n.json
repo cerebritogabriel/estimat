@@ -2200,8 +2200,8 @@
   "pt": "Pense no que realizar para ficar mais satisfeito.',c:'Pense no que conquistar para ficar mais satisfeito.',o:'Pense no que oferecer para ficar mais satisfeito"
  },
  "k0552": {
-  "es": "Estima tu acción',intro:'Introducción a actuar',af:'1. Afecto',meta:'2. ¿En qué meta actúas?',meta0:'2. ¿En qué actúas?',pick:'Elegir en el mapa',flu:'2.1 Intención de flujo',niv:'2.2 Nivel de meta',per:'3. Tiempo (opcional)',perq:'¿Por cuánto tiempo quieres mantener el enfoque de esta acción? Al registrar el resultado, se resta el tiempo de otras acciones que se superpusieron y ya tienen resultado.',perTip:'¿Por qué importa el tiempo?',perTx1:'Solemos calcular mal cuánto tarda algo. Casi siempre creemos que será más rápido. Se llama falacia de planificación: calcular de menos.',perTx2:'Elegir el tiempo te obliga a pensarlo. Después, en Resultado, puedes comparar lo previsto con lo real.',inv:'4. Energía y satisfacción',plan:'5. Plan',esp:'6. Especificaciones',espT:'Título',espPh:'Título: 2 o 3 palabras',espAuto:'Automático: ',espN:'Especificación (opcional)',note:'Completa lo que quieras. Si no pones tiempo, un cronómetro cuenta el que le dedicas.',fm:'Mapear',fi:'Actuar',fr:'Resultado',conf:'Confirmar acción',confd:'Ver Resultado',miss:'Falta: ',mMeta:'meta',mPer:'tiempo',mInv:'recipientes',ok:'Acción confirmada · ',closes:'cierra en ',atEnd:'evalúa al terminar',bay:'¿Cómo se mezcla tu predicción?',lastN:'La última vez escribiste:',pdq:'¿Cuánto tiempo por día planeas dedicarle?',opt:'(opcional)',pday:'por día',draft:'Borrador guardado',reset:'Reiniciar',afq:'Sobre el afecto',afr:'Si cambias una respuesta, las siguientes se rehacen.',prev:'Pantalla anterior',next:'Pantalla siguiente",
-  "pt": "Estime sua ação',intro:'Introdução a agir',af:'1. Afeto',meta:'2. Em que meta você age?',meta0:'2. Em que você age?',pick:'Escolher no mapa',flu:'2.1 Intenção de fluxo',niv:'2.2 Nível de meta',per:'3. Tempo (opcional)',perq:'Por quanto tempo você quer manter o foco desta ação? Ao registrar o resultado, desconta-se o tempo de outras ações que se sobrepuseram e já têm resultado.',perTip:'Por que o tempo importa?',perTx1:'Costumamos calcular mal quanto algo demora. Quase sempre achamos que será mais rápido. Isso se chama falácia do planejamento: calcular de menos.',perTx2:'Escolher o tempo obriga você a pensar nisso. Depois, em Resultado, você pode comparar o previsto com o real.',inv:'4. Energia e satisfação',plan:'5. Plano',esp:'6. Especificações',espT:'Título',espPh:'Título: 2 ou 3 palavras',espAuto:'Automático: ',espN:'Especificação (opcional)',note:'Complete o que quiser. Se não puser tempo, um cronômetro conta o que você dedica.',fm:'Mapear',fi:'Agir',fr:'Resultado',conf:'Confirmar ação',confd:'Ver Resultado',miss:'Falta: ',mMeta:'meta',mPer:'tempo',mInv:'recipientes',ok:'Ação confirmada · ',closes:'fecha em ',atEnd:'avalie ao terminar',bay:'Como sua previsão se mistura?',lastN:'Da última vez você escreveu:',pdq:'Quanto tempo por dia você planeja dedicar?',opt:'(opcional)',pday:'por dia',draft:'Rascunho salvo',reset:'Reiniciar',afq:'Sobre o afeto',afr:'Se você mudar uma resposta, as seguintes são refeitas.',prev:'Tela anterior',next:'Próxima tela"
+  "es": "Estima tu acción',intro:'Introducción a actuar',af:'1. Afecto',meta:'2. ¿En qué meta actúas?',meta0:'2. ¿En qué actúas?',pick:'Elegir en el mapa',flu:'2.1 Intención de flujo',niv:'2.2 Nivel de meta',per:'3. Tiempo',perq:'¿Por cuánto tiempo quieres mantener el enfoque de esta acción? Al registrar el resultado, se resta el tiempo de otras acciones que se superpusieron y ya tienen resultado.',perTip:'¿Por qué importa el tiempo?',perTx1:'Solemos calcular mal cuánto tarda algo. Casi siempre creemos que será más rápido. Se llama falacia de planificación: calcular de menos.',perTx2:'Elegir el tiempo te obliga a pensarlo. Después, en Resultado, puedes comparar lo previsto con lo real.',inv:'4. Energía y satisfacción',plan:'5. Plan',esp:'6. Especificaciones',espT:'Título',espPh:'Título: 2 o 3 palabras',espAuto:'Automático: ',espN:'Especificación',note:'Completa lo que quieras. Si no pones tiempo, un cronómetro cuenta el que le dedicas.',fm:'Mapear',fi:'Actuar',fr:'Resultado',conf:'Confirmar acción',confd:'Ver Resultado',miss:'Falta: ',mMeta:'meta',mPer:'tiempo',mInv:'recipientes',ok:'Acción confirmada · ',closes:'cierra en ',atEnd:'evalúa al terminar',bay:'¿Cómo se mezcla tu predicción?',lastN:'La última vez escribiste:',pdq:'¿Cuánto tiempo por día planeas dedicarle?',opt:'',pday:'por día',draft:'Borrador guardado',reset:'Reiniciar',afq:'Sobre el afecto',afr:'Si cambias una respuesta, las siguientes se rehacen.',prev:'Pantalla anterior',next:'Pantalla siguiente",
+  "pt": "Estime sua ação',intro:'Introdução a agir',af:'1. Afeto',meta:'2. Em que meta você age?',meta0:'2. Em que você age?',pick:'Escolher no mapa',flu:'2.1 Intenção de fluxo',niv:'2.2 Nível de meta',per:'3. Tempo',perq:'Por quanto tempo você quer manter o foco desta ação? Ao registrar o resultado, desconta-se o tempo de outras ações que se sobrepuseram e já têm resultado.',perTip:'Por que o tempo importa?',perTx1:'Costumamos calcular mal quanto algo demora. Quase sempre achamos que será mais rápido. Isso se chama falácia do planejamento: calcular de menos.',perTx2:'Escolher o tempo obriga você a pensar nisso. Depois, em Resultado, você pode comparar o previsto com o real.',inv:'4. Energia e satisfação',plan:'5. Plano',esp:'6. Especificações',espT:'Título',espPh:'Título: 2 ou 3 palavras',espAuto:'Automático: ',espN:'Especificação',note:'Complete o que quiser. Se não puser tempo, um cronômetro conta o que você dedica.',fm:'Mapear',fi:'Agir',fr:'Resultado',conf:'Confirmar ação',confd:'Ver Resultado',miss:'Falta: ',mMeta:'meta',mPer:'tempo',mInv:'recipientes',ok:'Ação confirmada · ',closes:'fecha em ',atEnd:'avalie ao terminar',bay:'Como sua previsão se mistura?',lastN:'Da última vez você escreveu:',pdq:'Quanto tempo por dia você planeja dedicar?',opt:'',pday:'por dia',draft:'Rascunho salvo',reset:'Reiniciar',afq:'Sobre o afeto',afr:'Se você mudar uma resposta, as seguintes são refeitas.',prev:'Tela anterior',next:'Próxima tela"
  },
  "k0553": {
   "es": "en '+PERN[c]:'al",
@@ -2328,8 +2328,8 @@
   "pt": "Afeto"
  },
  "k0584": {
-  "es": "¿Qué afecto predominó? Opcional.':'¿Cómo te sentiste al terminar? Opcional. Elige lo más cercano a lo que predominó",
-  "pt": "Que afeto predominou? Opcional.':'Como você se sentiu ao terminar? Opcional. Escolha o mais próximo do que predominou"
+  "es": "¿Qué afecto predominó?':'¿Cómo te sentiste al terminar? Elige lo más cercano a lo que predominó",
+  "pt": "Que afeto predominou?':'Como você se sentiu ao terminar? Escolha o mais próximo do que predominou"
  },
  "k0585": {
   "es": "Elige lo más cercano a lo que predomina. Para hasta donde quieras",
@@ -2500,8 +2500,8 @@
   "pt": "Por que comparar expectativa e realidade?',h1:'Comparar o que você esperava com o que aconteceu é a forma mais simples de aprender o que vale a pena para você.',h2:'Viés retrospectivo: depois do resultado achamos que «já sabíamos» (<a href=# data-ref=hind class=rfl>estudos sobre viés retrospectivo</a>). Por isso você avalia sem olhar sua previsão.',h3:'Viés de impacto: exageramos o quanto algo nos fará sentir no futuro (<a href=# data-ref=imp class=rfl>estudos sobre previsão afetiva</a>).',h4:'Pico e fim: lembramos sobretudo o momento mais intenso e o final (<a href=# data-ref=pe class=rfl>estudos sobre memória de experiências</a>). Por isso convém registrar logo.',h5:'Falácia do planejamento: subestimamos o tempo que algo leva (<a href=# data-ref=pf class=rfl>estudos sobre planejamento</a>).',h6:'Exemplo: você previu 80 de satisfação para um jantar e obteve 55. Da próxima vez, sua história avisa antes de agir"
  },
  "k0627": {
-  "es": "¿Qué evalúas?',qp:'1. Período',tm:'Tiempo real',tq:'¿Terminaste ahora?',tyes:'Sí, terminé ahora',tno:'No, ajustar el tiempo',tsl:'Desliza hacia la izquierda para restar el tiempo que no le dedicaste. El máximo es el tiempo desde que confirmaste la acción.',tmanual:'Escribir a mano',ng:['¿Qué pasó?','¿Qué te mostró?','¿Qué pide la próxima vez?'],tslide:'Usar la barra',tfree:'¿Cuánto tiempo le dedicaste? (opcional)',th:'horas',tmin:'min',ttot:'Tiempo total: ',tclose:' · cierre ',tplan:'Previste: ',tend:'al terminar',tedit:'Editar',ttip:'¿Por qué registrar el tiempo?',tt1:'Solemos subestimar cuánto tarda algo (falacia de planificación",
-  "pt": "O que você avalia?',qp:'1. Período',tm:'Tempo real',tq:'Você terminou agora?',tyes:'Sim, terminei agora',tno:'Não, ajustar o tempo',tsl:'Deslize para a esquerda para tirar o tempo que você não dedicou. O máximo é o tempo desde que você confirmou a ação.',tmanual:'Escrever à mão',ng:['O que aconteceu?','O que isso te mostrou?','O que pede da próxima vez?'],tslide:'Usar a barra',tfree:'Quanto tempo você dedicou? (opcional)',th:'horas',tmin:'min',ttot:'Tempo total: ',tclose:' · fechamento ',tplan:'Você previu: ',tend:'ao terminar',tedit:'Editar',ttip:'Por que registrar o tempo?',tt1:'Costumamos subestimar quanto algo demora (falácia do planejamento"
+  "es": "¿Qué evalúas?',qp:'1. Período',tm:'Tiempo real',tq:'¿Terminaste ahora?',tyes:'Sí, terminé ahora',tno:'No, ajustar el tiempo',tsl:'Desliza hacia la izquierda para restar el tiempo que no le dedicaste. El máximo es el tiempo desde que confirmaste la acción.',tmanual:'Escribir a mano',ng:['¿Qué pasó?','¿Qué te mostró?','¿Qué pide la próxima vez?'],tslide:'Usar la barra',tfree:'¿Cuánto tiempo le dedicaste?',th:'horas',tmin:'min',ttot:'Tiempo total: ',tclose:' · cierre ',tplan:'Previste: ',tend:'al terminar',tedit:'Editar',ttip:'¿Por qué registrar el tiempo?',tt1:'Solemos subestimar cuánto tarda algo (falacia de planificación",
+  "pt": "O que você avalia?',qp:'1. Período',tm:'Tempo real',tq:'Você terminou agora?',tyes:'Sim, terminei agora',tno:'Não, ajustar o tempo',tsl:'Deslize para a esquerda para tirar o tempo que você não dedicou. O máximo é o tempo desde que você confirmou a ação.',tmanual:'Escrever à mão',ng:['O que aconteceu?','O que isso te mostrou?','O que pede da próxima vez?'],tslide:'Usar a barra',tfree:'Quanto tempo você dedicou?',th:'horas',tmin:'min',ttot:'Tempo total: ',tclose:' · fechamento ',tplan:'Você previu: ',tend:'ao terminar',tedit:'Editar',ttip:'Por que registrar o tempo?',tt1:'Costumamos subestimar quanto algo demora (falácia do planejamento"
  },
  "k0628": {
   "es": "y otros, 1994).',tt2:'Comparar el tiempo previsto con el real, muchas veces, muestra hacia qué lado te equivocas. Un sesgo que se repite se puede corregir.',tt3:'El tiempo también da peso: en los promedios, una acción larga pesa más que una corta",
@@ -2516,8 +2516,8 @@
   "pt": "Plano',po:'O obstáculo apareceu?',pu:'Você usou seu plano?',yes:'Sim',no:'Não',part:'Em parte',nk:'Não sei',nt:'Nota',af:'Afeto ao"
  },
  "k0631": {
-  "es": "Acciones sin resultado',none:'No tienes acciones pendientes.',reg:'Registrar sin predicción',reev:'Reevaluar una ya evaluada',pthis:'este tiempo',ptm:'Tiempo',ptq:'¿Qué tiempo vas a registrar?',parea:'¿Qué nivel pesó más? (opcional)',ra:'Acción',rad:'Algo que hiciste sin predecir.',rp:'Período',rpd:'Sin expectativa previa. Los mismos pasos que con predicción",
-  "pt": "Ações sem resultado',none:'Você não tem ações pendentes.',reg:'Registrar sem previsão',reev:'Reavaliar uma já avaliada',pthis:'este tempo',ptm:'Tempo',ptq:'Que tempo você vai registrar?',parea:'Que nível pesou mais? (opcional)',ra:'Ação',rad:'Algo que você fez sem prever.',rp:'Período',rpd:'Sem expectativa prévia. Os mesmos passos que com previsão"
+  "es": "Acciones sin resultado',none:'No tienes acciones pendientes.',reg:'Registrar sin predicción',reev:'Reevaluar una ya evaluada',pthis:'este tiempo',ptm:'Tiempo',ptq:'¿Qué tiempo vas a registrar?',parea:'¿Qué nivel pesó más?',ra:'Acción',rad:'Algo que hiciste sin predecir.',rp:'Período',rpd:'Sin expectativa previa. Los mismos pasos que con predicción",
+  "pt": "Ações sem resultado',none:'Você não tem ações pendentes.',reg:'Registrar sem previsão',reev:'Reavaliar uma já avaliada',pthis:'este tempo',ptm:'Tempo',ptq:'Que tempo você vai registrar?',parea:'Que nível pesou mais?',ra:'Ação',rad:'Algo que você fez sem prever.',rp:'Período',rpd:'Sem expectativa prévia. Os mesmos passos que com previsão"
  },
  "k0632": {
   "es": "Resumen de resultados',sumq:'Expectativa y realidad',se:'Energía',ss:'Satisfacción',sc:'Cumplimiento',st:'Tiempo',sa:'Afecto',sob:'Obstáculo',spl:'Plan',exp:'Expectativa',real:'Realidad',plan100:'lo planeado',conf:'Confirmar resultados',confd:'Ver evolución',ok:'Resultados guardados',miss:'Falta: ',mv:'recipientes',md:'cumplimiento',mt:'tiempo',ma:'afecto',dia:'día',dias:'días',back:'Volver a editar',hw:'¿Cómo te fue en",
@@ -4724,11 +4724,43 @@
   "pt": "Definição"
  },
  "k1184": {
-  "es": "(opcional)",
-  "pt": "(opcional)"
+  "es": "",
+  "pt": ""
  },
  "k1185": {
   "es": "Ideal y significativa",
   "pt": "Ideal e significativa"
+ },
+ "k1186": {
+  "es": "Plazo",
+  "pt": "Prazo"
+ },
+ "k1187": {
+  "es": "¿Cuánto tiempo?",
+  "pt": "Quanto tempo?"
+ },
+ "k1188": {
+  "es": "Definido",
+  "pt": "Definido"
+ },
+ "k1189": {
+  "es": "Sin definir",
+  "pt": "Sem definir"
+ },
+ "k1190": {
+  "es": "Un cronómetro cuenta desde que confirmas.",
+  "pt": "Um cronômetro conta desde que você confirma."
+ },
+ "k1191": {
+  "es": "Al final del plazo anotas cuánto le dedicaste.",
+  "pt": "No fim do prazo você anota quanto dedicou."
+ },
+ "k1192": {
+  "es": "¿Cuánto tiempo en total, en este plazo?",
+  "pt": "Quanto tempo no total, neste prazo?"
+ },
+ "k1193": {
+  "es": "por día, en promedio",
+  "pt": "por dia, em média"
  }
 }
