@@ -4712,16 +4712,16 @@
   "pt": "O recipiente de energia do app, enchendo enquanto se mede"
  },
  "k1181": {
-  "es": "Agradable o desagradable",
-  "pt": "Agradável ou desagradável"
+  "es": "Agradabilidad",
+  "pt": "Agradabilidade"
  },
  "k1182": {
   "es": "Intensidad",
   "pt": "Intensidade"
  },
  "k1183": {
-  "es": "Definición",
-  "pt": "Definição"
+  "es": "Etiquetado afectivo",
+  "pt": "Rotulagem afetiva"
  },
  "k1184": {
   "es": "",
@@ -4732,8 +4732,8 @@
   "pt": "Ideal e significativa"
  },
  "k1186": {
-  "es": "Plazo",
-  "pt": "Prazo"
+  "es": "Inicio",
+  "pt": "Início"
  },
  "k1187": {
   "es": "¿Cuánto tiempo?",
@@ -4762,5 +4762,77 @@
  "k1193": {
   "es": "por día, en promedio",
   "pt": "por dia, em média"
+ },
+ "k1194": {
+  "es": "Para buscar por niveles, elige antes la agradabilidad.",
+  "pt": "Para buscar por níveis, escolha antes a agradabilidade."
+ },
+ "k1195": {
+  "es": "¿Qué pasó?",
+  "pt": "O que aconteceu?"
+ },
+ "k1196": {
+  "es": "Como esperaba",
+  "pt": "Como eu esperava"
+ },
+ "k1197": {
+  "es": "Mejor",
+  "pt": "Melhor"
+ },
+ "k1198": {
+  "es": "Peor",
+  "pt": "Pior"
+ },
+ "k1199": {
+  "es": "¿Hubo un obstáculo?",
+  "pt": "Houve um obstáculo?"
+ },
+ "k1200": {
+  "es": "¿Usaste tu plan?",
+  "pt": "Você usou seu plano?"
+ },
+ "k1201": {
+  "es": "Especificar",
+  "pt": "Especificar"
+ },
+ "k1202": {
+  "es": "No tenía plan",
+  "pt": "Não tinha plano"
+ },
+ "k1203": {
+  "es": "¿Qué te mostró?",
+  "pt": "O que te mostrou?"
+ },
+ "k1204": {
+  "es": "Algo nuevo de mí",
+  "pt": "Algo novo sobre mim"
+ },
+ "k1205": {
+  "es": "Algo nuevo",
+  "pt": "Algo novo"
+ },
+ "k1206": {
+  "es": "Nada claro",
+  "pt": "Nada claro"
+ },
+ "k1207": {
+  "es": "¿Qué pide la próxima?",
+  "pt": "O que pede da próxima vez?"
+ },
+ "k1208": {
+  "es": "Repetir igual",
+  "pt": "Repetir igual"
+ },
+ "k1209": {
+  "es": "Bajar al mínimo",
+  "pt": "Descer ao mínimo"
+ },
+ "k1210": {
+  "es": "Plan para el obstáculo",
+  "pt": "Plano para o obstáculo"
+ },
+ "k1211": {
+  "es": "Revisar la meta",
+  "pt": "Revisar a meta"
  }
 }
