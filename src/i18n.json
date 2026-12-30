@@ -140,8 +140,8 @@
   "pt": "A estrutura do app se apoia principalmente em: <a href=# data-ref=cib class=rfl>cibernética<\\/a>, <a href=# data-ref=info class=rfl>teoria da informação<\\/a>, <a href=# data-ref=imp class=rfl>previsão afetiva<\\/a>, <a href=# data-ref=bayes class=rfl>atualização bayesiana<\\/a> e <a href=# data-ref=neg class=rfl>negociação<\\/a>.<br>*Seus dados ficam no seu dispositivo, sem criar uma conta"
  },
  "k0036": {
-  "es": "En esta parte haremos tu mapa de metas para elegir mejor qué probar. Con él podrás construir después tu mapa de metas con un fin",
-  "pt": "Nesta parte faremos seu mapa de metas para escolher melhor o que experimentar. Com ele poderá construir depois seu mapa de metas com um fim"
+  "es": "Acá dividiremos tus expectativas de quién quieres ser en metas intangibles",
+  "pt": "Aqui dividiremos suas expectativas de quem você quer ser em metas intangíveis"
  },
  "k0037": {
   "es": "Paras cuando tengas confianza suficiente para probar. Toca «Probar», abajo",
@@ -1340,8 +1340,8 @@
   "pt": "Cansaço"
  },
  "k0337": {
-  "es": "El lunes','Lu sentía que su motivación se derramaba. El domingo meditó y decidió cambiar toda su vida el lunes. El miércoles ya había abandonado. Le faltaba una pieza: un plan",
-  "pt": "A segunda-feira','Lu sentia que sua motivação se derramava. No domingo meditou e decidiu mudar toda a sua vida na segunda-feira. Na quarta já tinha desistido. Faltava uma peça: um plano"
+  "es": "El lunes','Lu sentía que su motivación se derramaba. El domingo meditó y decidió cambiar toda su vida el lunes. El miércoles ya había abandonado. Le faltaba una pieza",
+  "pt": "A segunda-feira','Lu sentia que sua motivação se derramava. No domingo meditou e decidiu mudar toda a sua vida na segunda-feira. Na quarta já tinha desistido. Faltava uma peça"
  },
  "k0338": {
   "es": "Una pista','Lu dejó sus metas, hasta que vio en Instagram a un chiflado gentil que decía: «Tu necesidad pide. Tu expectativa imagina. La realidad responde». Así encontró la",
@@ -1372,16 +1372,16 @@
   "pt": "a realidade respondeu menos. Não saiu como pensava, mas ajudou um pouco. Buscou outra ação"
  },
  "k0345": {
-  "es": "Un patrón','Con el tiempo notó algo. Con euforia, se esforzaba de más en cosas que la satisfacían menos de lo esperado. Meditando, notaba la",
-  "pt": "Um padrão','Com o tempo notou algo. Com euforia, se esforçava demais em coisas que a satisfaziam menos do que esperava. Meditando, percebia a"
+  "es": "Un patrón','Con el etiquetado emocional notó algo. Con euforia, se esforzaba de más en cosas que la satisfacían menos de lo esperado. Meditando, notaba la",
+  "pt": "Um padrão','Com a etiquetagem emocional notou algo. Com euforia, se esforçava demais em coisas que a satisfaziam menos do que esperava. Meditando, percebia a"
  },
  "k0346": {
   "es": "así empezó a negociar dónde poner su energía",
   "pt": "assim começou a negociar onde colocar sua energia"
  },
  "k0347": {
-  "es": "Hoy','Lu no es presidenta de Estados Unidos. Pero la gente ya no se aleja por su enojo, y va mejorando con su mapa, una piecita más segura cada vez. Ya no promete todo el lunes",
-  "pt": "Hoje','Lu não é presidente dos Estados Unidos. Mas as pessoas já não se afastam por causa da sua irritação, e ela vai melhorando com seu mapa, uma pecinha mais segura de cada vez. Já não promete tudo na segunda-feira"
+  "es": "¿Qué pasó con Lu hoy?','Lu, hoy, no es presidenta de Estados Unidos. Pero la gente ya no se aleja por su enojo, y va mejorando con su mapa, una piecita más segura cada vez. Ya no promete todo el lunes",
+  "pt": "O que aconteceu com Lu hoje?','Lu, hoje, não é presidente dos Estados Unidos. Mas as pessoas já não se afastam por causa da sua irritação, e ela vai melhorando com seu mapa, uma pecinha mais segura de cada vez. Já não promete tudo na segunda-feira"
  },
  "k0348": {
   "es": "Cerrar historia",
@@ -1428,8 +1428,8 @@
   "pt": "explicação"
  },
  "k0359": {
-  "es": "Plazo',done:'Cumplida',mark:'Marcar cumplida',late:'Vencida',on:'Cumplida a tiempo',m1:'Misión 1 · Confirmar 30 resultados',m2:'Misión 2 · Nombrar emociones en los 4 niveles',m3:'Misión 3 · Leer 3 fuentes para cuestionar',w3:'Evolución · Fuentes',r1:'Primera fuente leída',r2:'Segunda fuente leída',r3:'Tercera fuente leída',w:'Probé',w2:'Probar · Afecto',g1:'10 resultados confirmados',g2:'20 resultados confirmados',g3:'30 resultados confirmados',g4:'5 resultados con la emoción nombrada',g5:'10 resultados con la emoción nombrada',g6:'Una emoción en cada uno de los 4 niveles',l4:'Metas con plazo: les pones fecha y las cumples a tiempo.',l4b:'Se libera con 3 misiones: 30 resultados confirmados, 10 con la emoción nombrada en los 4 niveles y 3 fuentes leídas.',l5:'Nivel 5',l5a:'Resultado automático cuando ya predices bien.',l5b:'Con chequeos sorpresa para confirmarla",
-  "pt": "Prazo',done:'Cumprida',mark:'Marcar cumprida',late:'Vencida',on:'Cumprida no prazo',m1:'Missão 1 · Confirmar 30 resultados',m2:'Missão 2 · Nomear emoções nos 4 níveis',m3:'Missão 3 · Ler 3 fontes para questionar',w3:'Evolução · Fontes',r1:'Primeira fonte lida',r2:'Segunda fonte lida',r3:'Terceira fonte lida',w:'Experimentei',w2:'Experimentar · Afeto',g1:'10 resultados confirmados',g2:'20 resultados confirmados',g3:'30 resultados confirmados',g4:'5 resultados com a emoção nomeada',g5:'10 resultados com a emoção nomeada',g6:'Uma emoção em cada um dos 4 níveis',l4:'Metas com prazo: você põe data e as cumpre a tempo.',l4b:'Libera com 3 missões: 30 resultados confirmados, 10 com a emoção nomeada nos 4 níveis e 3 fontes lidas.',l5:'Nível 5',l5a:'Resultado automático quando você já prevê bem.',l5b:'Com checagens surpresa para confirmá-la"
+  "es": "Plazo',done:'Cumplida',mark:'Marcar cumplida',late:'Vencida',on:'Cumplida a tiempo',m1:'Misión 1 · Confirmar 30 resultados',m2:'Misión 2 · Nombrar emociones en los 4 niveles',m3:'Misión 3 · Leer 3 fuentes para cuestionar',w3:'Evolución · Fuentes',r1:'Primera fuente leída',r2:'Segunda fuente leída',r3:'Tercera fuente leída',w:'Resultado',w2:'Probar · Afecto',g1:'10 resultados confirmados',g2:'20 resultados confirmados',g3:'30 resultados confirmados',g4:'5 resultados con la emoción nombrada',g5:'10 resultados con la emoción nombrada',g6:'Una emoción en cada uno de los 4 niveles',l4:'Metas con plazo: les pones fecha y las cumples a tiempo.',l4b:'Se libera con 3 misiones: 30 resultados confirmados, 10 con la emoción nombrada en los 4 niveles y 3 fuentes leídas.',l5:'Nivel 5',l5a:'Resultado automático cuando ya predices bien.',l5b:'Con chequeos sorpresa para confirmarla",
+  "pt": "Prazo',done:'Cumprida',mark:'Marcar cumprida',late:'Vencida',on:'Cumprida no prazo',m1:'Missão 1 · Confirmar 30 resultados',m2:'Missão 2 · Nomear emoções nos 4 níveis',m3:'Missão 3 · Ler 3 fontes para questionar',w3:'Evolução · Fontes',r1:'Primeira fonte lida',r2:'Segunda fonte lida',r3:'Terceira fonte lida',w:'Resultado',w2:'Experimentar · Afeto',g1:'10 resultados confirmados',g2:'20 resultados confirmados',g3:'30 resultados confirmados',g4:'5 resultados com a emoção nomeada',g5:'10 resultados com a emoção nomeada',g6:'Uma emoção em cada um dos 4 níveis',l4:'Metas com prazo: você põe data e as cumpre a tempo.',l4b:'Libera com 3 missões: 30 resultados confirmados, 10 com a emoção nomeada nos 4 níveis e 3 fontes lidas.',l5:'Nível 5',l5a:'Resultado automático quando você já prevê bem.',l5b:'Com checagens surpresa para confirmá-la"
  },
  "k0360": {
   "es": "Ya restado, registrado en el mismo tiempo:<br>',o:'otra acción",
@@ -2200,8 +2200,8 @@
   "pt": "Pense no que realizar para ficar mais satisfeito.',c:'Pense no que conquistar para ficar mais satisfeito.',o:'Pense no que oferecer para ficar mais satisfeito"
  },
  "k0552": {
-  "es": "Estima tu acción',intro:'Introducción a probar',af:'1. Afecto',meta:'2. ¿Qué meta pruebas?',meta0:'2. ¿Qué pruebas?',pick:'Elegir en el mapa',flu:'2.1 Intención de flujo',niv:'2.2 Nivel de meta',per:'3. Tiempo',perq:'¿Por cuánto tiempo quieres mantener el enfoque de esta acción? Al registrar el resultado, se resta el tiempo de otras acciones que se superpusieron y ya tienen resultado.',perTip:'¿Por qué importa el tiempo?',perTx1:'Solemos calcular mal cuánto tarda algo. Casi siempre creemos que será más rápido. Se llama falacia de planificación: calcular de menos.',perTx2:'Elegir el tiempo te obliga a pensarlo. Después, en «Probé», puedes comparar lo previsto con lo real.',inv:'4. Esfuerzo y satisfacción',plan:'5. Plan',esp:'6. Especificaciones',espT:'Título',espPh:'Título: 2 o 3 palabras',espAuto:'Automático: ',espN:'Especificación',note:'Completa lo que quieras. Si no pones tiempo, un cronómetro cuenta el que le dedicas.',fm:'Mapear',fi:'Probar',fr:'Probé',conf:'Confirmar acción',confd:'Ir a Probé',miss:'Falta: ',mMeta:'meta',mPer:'tiempo',mInv:'recipientes',ok:'Acción confirmada · ',closes:'cierra en ',atEnd:'evalúa al terminar',bay:'¿Cómo se mezcla tu predicción?',lastN:'La última vez escribiste:',pdq:'¿Cuánto tiempo por día planeas dedicarle?',opt:'',pday:'por día',draft:'Borrador guardado',reset:'Reiniciar',afq:'Sobre el afecto',afr:'Si cambias una respuesta, las siguientes se rehacen.',prev:'Pantalla anterior',next:'Pantalla siguiente",
-  "pt": "Estime sua ação',intro:'Introdução a experimentar',af:'1. Afeto',meta:'2. Qual meta você experimenta?',meta0:'2. O que você experimenta?',pick:'Escolher no mapa',flu:'2.1 Intenção de fluxo',niv:'2.2 Nível de meta',per:'3. Tempo',perq:'Por quanto tempo você quer manter o foco desta ação? Ao registrar o resultado, desconta-se o tempo de outras ações que se sobrepuseram e já têm resultado.',perTip:'Por que o tempo importa?',perTx1:'Costumamos calcular mal quanto algo demora. Quase sempre achamos que será mais rápido. Isso se chama falácia do planejamento: calcular de menos.',perTx2:'Escolher o tempo obriga você a pensar nisso. Depois, em «Experimentei», você pode comparar o previsto com o real.',inv:'4. Esforço e satisfação',plan:'5. Plano',esp:'6. Especificações',espT:'Título',espPh:'Título: 2 ou 3 palavras',espAuto:'Automático: ',espN:'Especificação',note:'Complete o que quiser. Se não puser tempo, um cronômetro conta o que você dedica.',fm:'Mapear',fi:'Experimentar',fr:'Experimentei',conf:'Confirmar ação',confd:'Ir para Experimentei',miss:'Falta: ',mMeta:'meta',mPer:'tempo',mInv:'recipientes',ok:'Ação confirmada · ',closes:'fecha em ',atEnd:'avalie ao terminar',bay:'Como sua previsão se mistura?',lastN:'Da última vez você escreveu:',pdq:'Quanto tempo por dia você planeja dedicar?',opt:'',pday:'por dia',draft:'Rascunho salvo',reset:'Reiniciar',afq:'Sobre o afeto',afr:'Se você mudar uma resposta, as seguintes são refeitas.',prev:'Tela anterior',next:'Próxima tela"
+  "es": "Estima tu acción',intro:'Introducción a probar',af:'1. Afecto',meta:'2. ¿Qué meta pruebas?',meta0:'2. ¿Qué pruebas?',pick:'Elegir en el mapa',flu:'2.1 Intención de flujo',niv:'2.2 Nivel de meta',per:'3. Tiempo',perq:'¿Por cuánto tiempo quieres mantener el enfoque de esta acción? Al registrar el resultado, se resta el tiempo de otras acciones que se superpusieron y ya tienen resultado.',perTip:'¿Por qué importa el tiempo?',perTx1:'Solemos calcular mal cuánto tarda algo. Casi siempre creemos que será más rápido. Se llama falacia de planificación: calcular de menos.',perTx2:'Elegir el tiempo te obliga a pensarlo. Después, en «Resultado», puedes comparar lo previsto con lo real.',inv:'4. Esfuerzo y satisfacción',plan:'5. Plan',esp:'6. Especificaciones',espT:'Título',espPh:'Título: 2 o 3 palabras',espAuto:'Automático: ',espN:'Especificación',note:'Completa lo que quieras. Si no pones tiempo, un cronómetro cuenta el que le dedicas.',fm:'Mapear',fi:'Probar',fr:'Resultado',conf:'Confirmar acción',confd:'Ir a Resultado',miss:'Falta: ',mMeta:'meta',mPer:'tiempo',mInv:'recipientes',ok:'Acción confirmada · ',closes:'cierra en ',atEnd:'evalúa al terminar',bay:'¿Cómo se mezcla tu predicción?',lastN:'La última vez escribiste:',pdq:'¿Cuánto tiempo por día planeas dedicarle?',opt:'',pday:'por día',draft:'Borrador guardado',reset:'Reiniciar',afq:'Sobre el afecto',afr:'Si cambias una respuesta, las siguientes se rehacen.',prev:'Pantalla anterior',next:'Pantalla siguiente",
+  "pt": "Estime sua ação',intro:'Introdução a experimentar',af:'1. Afeto',meta:'2. Qual meta você experimenta?',meta0:'2. O que você experimenta?',pick:'Escolher no mapa',flu:'2.1 Intenção de fluxo',niv:'2.2 Nível de meta',per:'3. Tempo',perq:'Por quanto tempo você quer manter o foco desta ação? Ao registrar o resultado, desconta-se o tempo de outras ações que se sobrepuseram e já têm resultado.',perTip:'Por que o tempo importa?',perTx1:'Costumamos calcular mal quanto algo demora. Quase sempre achamos que será mais rápido. Isso se chama falácia do planejamento: calcular de menos.',perTx2:'Escolher o tempo obriga você a pensar nisso. Depois, em «Resultado», você pode comparar o previsto com o real.',inv:'4. Esforço e satisfação',plan:'5. Plano',esp:'6. Especificações',espT:'Título',espPh:'Título: 2 ou 3 palavras',espAuto:'Automático: ',espN:'Especificação',note:'Complete o que quiser. Se não puser tempo, um cronômetro conta o que você dedica.',fm:'Mapear',fi:'Experimentar',fr:'Resultado',conf:'Confirmar ação',confd:'Ir para Resultado',miss:'Falta: ',mMeta:'meta',mPer:'tempo',mInv:'recipientes',ok:'Ação confirmada · ',closes:'fecha em ',atEnd:'avalie ao terminar',bay:'Como sua previsão se mistura?',lastN:'Da última vez você escreveu:',pdq:'Quanto tempo por dia você planeja dedicar?',opt:'',pday:'por dia',draft:'Rascunho salvo',reset:'Reiniciar',afq:'Sobre o afeto',afr:'Se você mudar uma resposta, as seguintes são refeitas.',prev:'Tela anterior',next:'Próxima tela"
  },
  "k0553": {
   "es": "en '+PERN[c]:'al",
@@ -2404,8 +2404,8 @@
   "pt": "Previsão de bem-estar</div>'+(a.touchedPron?bar('Esforço',a.pron.m,'#4c9bb3')+bar('Satisfação"
  },
  "k0603": {
-  "es": "Sin predicción todavía. Puedes marcarla en Probar",
-  "pt": "Ainda sem previsão. Você pode marcá-la em Experimentar"
+  "es": "Sin predicción todavía. Puedes marcarla en Expectativa",
+  "pt": "Ainda sem previsão. Você pode marcá-la em Expectativa"
  },
  "k0604": {
   "es": "Estimación guardada: puedes volver a editarla. Al confirmar, pasa a tus registros. Después de hacer la acción, vuelve a",
@@ -3116,8 +3116,8 @@
   "pt": "um momento ou um período','Como foi, sem previsão"
  },
  "k0781": {
-  "es": "Satisfacción','Tu satisfacción acumulada. Suma lo que obtuviste en cada resultado, no solo lo de hoy.'],['Últimos 7 días','Cuánto sumaste cada día de la última semana.'],['Cumplimiento','Cuánto cumpliste de lo que planeaste.'],['Nivel','Tu nivel y tu árbol. Cada nivel abre una función nueva.'],['@fab','Mapear, Probar y Probé. Empieza por el que quieras",
-  "pt": "Satisfação','Sua satisfação acumulada. Soma o que você obteve em cada resultado, não só o de hoje.'],['Últimos 7 dias','Quanto você somou a cada dia da última semana.'],['Cumprimento','Quanto você cumpriu do que planejou.'],['Nível','Seu nível e sua árvore. Cada nível abre uma função nova.'],['@fab','Mapear, Experimentar e Experimentei. Comece pelo que quiser"
+  "es": "Satisfacción','Tu satisfacción acumulada. Suma lo que obtuviste en cada resultado, no solo lo de hoy.'],['Últimos 7 días','Cuánto sumaste cada día de la última semana.'],['Cumplimiento','Cuánto cumpliste de lo que planeaste.'],['Nivel','Tu nivel y tu árbol. Cada nivel abre una función nueva.'],['@fab','Tus cuatro puertas. En Registro anotas la expectativa, antes, y el resultado, después",
+  "pt": "Satisfação','Sua satisfação acumulada. Soma o que você obteve em cada resultado, não só o de hoje.'],['Últimos 7 dias','Quanto você somou a cada dia da última semana.'],['Cumprimento','Quanto você cumpriu do que planejou.'],['Nível','Seu nível e sua árvore. Cada nível abre uma função nova.'],['@fab','Suas quatro portas. Em Registro você anota a expectativa, antes, e o resultado, depois"
  },
  "k0782": {
   "es": "Siguiente',skip:'Saltar',end:'Listo",
@@ -4564,8 +4564,8 @@
   "pt": "Toda necessidade traz expectativa…"
  },
  "k1144": {
-  "es": "…y falta una pequeña pieza para realizarla.",
-  "pt": "…e falta uma pequena peça para realizá-la."
+  "es": "…y, a veces, falta una pequeña pieza para realizarla.",
+  "pt": "…e, às vezes, falta uma pequena peça para realizá-la."
  },
  "k1145": {
   "es": "Estimando,",
@@ -4836,7 +4836,7 @@
   "pt": "Revisar a meta"
  },
  "k1212": {
-  "es": "Probé",
-  "pt": "Experimentei"
+  "es": "Resultado",
+  "pt": "Resultado"
  }
 }
