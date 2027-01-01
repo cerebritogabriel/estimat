@@ -1440,8 +1440,8 @@
   "pt": "Você subiu para o nível ',p:'Você ganhou o título de ',g:'Complete o nível 1 para ganhar o título de ',a1:'Sua árvore tem ',a:' níveis de ramos, um a mais por nível.',t:['','','Conhecedor"
  },
  "k0362": {
-  "es": "¿En qué nivel lo sientes?',fi:'¿Qué tipo?',em:'¿Cuál es?',mo:'¿Algo más específico?',at:'¿Vino de un atajo?',no:'No',just:'Es ',just2:', sin más',imita:'Imita: ',from:'Se apoya en: ',up:'Sube de nivel: ',via:'atajo',kz:'Kurzban: ',src:'Funciones: hipótesis evolutivas, resumen nuestro.',srcq:'Ver fuentes',srcl:'Fuente',clr:'Borrar afecto",
-  "pt": "Em que nível você sente?',fi:'Que tipo?',em:'Qual é?',mo:'Algo mais específico?',at:'Veio de um atalho?',no:'Não',just:'É ',just2:', só isso',imita:'Imita: ',from:'Apoia-se em: ',up:'Sobe de nível: ',via:'atalho',kz:'Kurzban: ',src:'Funções: hipóteses evolutivas, resumo nosso.',srcq:'Ver fontes',srcl:'Fonte',clr:'Apagar afeto"
+  "es": "¿En qué nivel lo sientes?',fi:'¿Qué tipo?',em:'¿Cuál es?',mo:'¿Algo más específico?',at:'¿Vino de un atajo?',no:'No',just:'Es ',just2:', sin más',imita:'Activa, sin la situación real: ',from:'Se apoya en: ',up:'Sube de nivel: ',via:'atajo',kz:'Kurzban: ',src:'Funciones: hipótesis evolutivas, resumen nuestro.',srcq:'Ver fuentes',srcl:'Fuente',clr:'Borrar afecto",
+  "pt": "Em que nível você sente?',fi:'Que tipo?',em:'Qual é?',mo:'Algo mais específico?',at:'Veio de um atalho?',no:'Não',just:'É ',just2:', só isso',imita:'Ativa, sem a situação real: ',from:'Apoia-se em: ',up:'Sobe de nível: ',via:'atalho',kz:'Kurzban: ',src:'Funções: hipóteses evolutivas, resumo nosso.',srcq:'Ver fontes',srcl:'Fonte',clr:'Apagar afeto"
  },
  "k0363": {
   "es": "Ya ganaste',t:'Próximo nivel',l:[['Nivel 2','Elegir metas de tu mapa al probar y al evaluar el resultado. Se abre el afecto: cómo te sientes, con Neutro, Media y sus números.','Se libera al completar tu mapa y hacer una acción.'],['Nivel 3','Rutinas de acción que llevas a tu calendario. En el afecto: barras, nombres de emociones y «Empezar por el nivel».','Cada vez estimas de nuevo y comparas con lo que pasó. Se libera al completar el nivel 2.'],['Nivel 4','Metas con plazo: les pones fecha y las cumples a tiempo.','Se libera con 3 misiones: 30 resultados confirmados, 10 con la emoción nombrada en los 4 niveles y 3 fuentes leídas",
@@ -3164,8 +3164,8 @@
   "pt": "Salvo"
  },
  "k0793": {
-  "es": "En ese caso, ESTIMAT te ofrece una pieza central: el mapeo de expectativas para el bienestar.",
-  "pt": "Nesse caso, o ESTIMAT oferece a você uma peça central: o mapeamento de expectativas para o bem-estar."
+  "es": "En ese caso, ESTIMAT te ofrece una herramienta central: el mapeo de expectativas para el bienestar.",
+  "pt": "Nesse caso, o ESTIMAT oferece a você uma ferramenta central: o mapeamento de expectativas para o bem-estar."
  },
  "k0794": {
   "es": "Con tus acciones específicas, apostamos a que tus expectativas van a",
@@ -4838,5 +4838,29 @@
  "k1212": {
   "es": "Resultado",
   "pt": "Resultado"
+ },
+ "k1213": {
+  "es": "Por qué alguien mira pornografía",
+  "pt": "Por que alguém vê pornografia"
+ },
+ "k1214": {
+  "es": "Bőthe y otros (2021), Psychology of Addictive Behaviors.",
+  "pt": "Bőthe e outros (2021), Psychology of Addictive Behaviors."
+ },
+ "k1215": {
+  "es": "Es como una plaza a la que llegan varias calles. Con encuestas a más de 2.600 personas encontraron ocho motivos: placer, curiosidad, fantasía, aburrimiento, estrés, distraerse de lo que se siente, insatisfacción sexual y conocerse.",
+  "pt": "É como uma praça aonde chegam várias ruas. Com questionários a mais de 2.600 pessoas, encontraram oito motivos: prazer, curiosidade, fantasia, tédio, estresse, se distrair do que se sente, insatisfação sexual e se conhecer."
+ },
+ "k1216": {
+  "es": "Por eso la ficha de pornografía no culpa a una sola emoción y te pregunta si te cuesta parar.",
+  "pt": "Por isso a ficha de pornografia não culpa uma só emoção e pergunta se é difícil parar."
+ },
+ "k1217": {
+  "es": "Son motivos contados por las propias personas: no prueban qué causa qué. Repartirlos entre los niveles de ESTIMAT es propuesta nuestra.",
+  "pt": "São motivos contados pelas próprias pessoas: não provam o que causa o quê. Distribuí-los entre os níveis do ESTIMAT é proposta nossa."
+ },
+ "k1218": {
+  "es": "Nos apartamos de él en un punto: pasamos placer sensorial, picante y orgasmo de «Peligros y oportunidades» a Corporal",
+  "pt": "Nós nos afastamos dele em um ponto: passamos prazer sensorial, ardência e orgasmo de «Perigos e oportunidades» para Corporal"
  }
 }
