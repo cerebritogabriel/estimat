@@ -980,12 +980,12 @@
   "pt": "Missão 2 · Fazer uma"
  },
  "k0247": {
-  "es": "Promedios según el tiempo dedicado: una acción larga pesa más. Un período evaluado reparte su valor en todos sus días.',tr:'Cambio en la semana:',ex:'Flecha: compara los días más recientes con los primeros días con registros, en puntos de 0 a 100. Con pocos días puede ser azar",
-  "pt": "Médias segundo o tempo dedicado: uma ação longa pesa mais. Um período avaliado reparte seu valor em todos os seus dias.',tr:'Mudança na semana:',ex:'Seta: compara os dias mais recentes com os primeiros dias com registros, em pontos de 0 a 100. Com poucos dias pode ser acaso"
+  "es": "Promedios según el tiempo dedicado: una acción larga pesa más. Un período evaluado reparte su valor en todos sus días.',tr:'Cambio en el período:',ex:'Flecha: compara los días más recientes con los primeros días con registros, en puntos de 0 a 100. Con pocos días puede ser azar",
+  "pt": "Médias segundo o tempo dedicado: uma ação longa pesa mais. Um período avaliado reparte seu valor em todos os seus dias.',tr:'Mudança no período:',ex:'Seta: compara os dias mais recentes com os primeiros dias com registros, em pontos de 0 a 100. Com poucos dias pode ser acaso"
  },
  "k0248": {
-  "es": "días',d30:'últimos 30 días',h12:'últimas 12 horas',ad7:'hace 7 días',ad30:'hace 30 días',ah12:'hace 12 horas',now:'ahora',none:'sin registros',s1:'Satisfacción promedio de cada barra (un día o una hora), de 0 a 100 %, según tus resultados.',c1:'Cumplimiento promedio de cada barra. La barra llena es 100 %, lo planeado.',avg:'Punteado: promedio del período.',tap:'Toca el período subrayado para cambiar entre 7 días, 30 días y 12 horas.',aria:'Satisfacción del período. Toca una barra para ver sus registros.',ariaC:'Cumplimiento del",
-  "pt": "dias',d30:'últimos 30 dias',h12:'últimas 12 horas',ad7:'há 7 dias',ad30:'há 30 dias',ah12:'há 12 horas',now:'agora',none:'sem registros',s1:'Satisfação média de cada barra (um dia ou uma hora), de 0 a 100 %, segundo seus resultados.',c1:'Cumprimento médio de cada barra. A barra cheia é 100 %, o planejado.',avg:'Pontilhado: média do período.',tap:'Toque no período sublinhado para mudar entre 7 dias, 30 dias e 12 horas.',aria:'Satisfação do período. Toque numa barra para ver seus registros.',ariaC:'Cumprimento do"
+  "es": "días',d30:'últimos 30 días',h12:'últimas 12 horas',d90:'último trimestre',d180:'último semestre',ad7:'hace 7 días',ad30:'hace 30 días',ah12:'hace 12 horas',now:'ahora',none:'sin registros',s1:'Satisfacción promedio de cada barra (una hora, un día o una semana), de 0 a 100 %, según tus resultados.',c1:'Cumplimiento promedio de cada barra. La barra llena es 100 %, lo planeado.',avg:'Punteado: promedio del período.',tap:'Toca el período, abajo en el centro, para cambiarlo: cambia todos los gráficos de esta pantalla.',aria:'Satisfacción del período. Toca una barra para ver sus registros.',ariaC:'Cumplimiento del",
+  "pt": "dias',d30:'últimos 30 dias',h12:'últimas 12 horas',d90:'último trimestre',d180:'último semestre',ad7:'há 7 dias',ad30:'há 30 dias',ah12:'há 12 horas',now:'agora',none:'sem registros',s1:'Satisfação média de cada barra (uma hora, um dia ou uma semana), de 0 a 100 %, segundo seus resultados.',c1:'Cumprimento médio de cada barra. A barra cheia é 100 %, o planejado.',avg:'Pontilhado: média do período.',tap:'Toque no período, embaixo no centro, para mudá-lo: muda todos os gráficos desta tela.',aria:'Satisfação do período. Toque numa barra para ver seus registros.',ariaC:'Cumprimento do"
  },
  "k0249": {
   "es": "Satisfacción',acc:'Acumulada',day:'Por día',q:'¿Qué muestran las barras de satisfacción por día",
@@ -3116,8 +3116,8 @@
   "pt": "um momento ou um período','Como foi, sem previsão"
  },
  "k0781": {
-  "es": "Satisfacción','Tu satisfacción acumulada. Suma lo que obtuviste en cada resultado, no solo lo de hoy.'],['Últimos 7 días','Cuánto sumaste cada día de la última semana.'],['Cumplimiento','Cuánto cumpliste de lo que planeaste.'],['Nivel','Tu nivel y tu árbol. Cada nivel abre una función nueva.'],['@fab','Tus cuatro puertas. En Registro anotas la expectativa, antes, y el resultado, después",
-  "pt": "Satisfação','Sua satisfação acumulada. Soma o que você obteve em cada resultado, não só o de hoje.'],['Últimos 7 dias','Quanto você somou a cada dia da última semana.'],['Cumprimento','Quanto você cumpriu do que planejou.'],['Nível','Seu nível e sua árvore. Cada nível abre uma função nova.'],['@fab','Suas quatro portas. Em Registro você anota a expectativa, antes, e o resultado, depois"
+  "es": "Satisfacción','Tu satisfacción acumulada. Suma lo que obtuviste en cada resultado, no solo lo de hoy.'],['Esfuerzo','Cuánto esfuerzo pusiste cada día.'],['Cumplimiento','Cuánto cumpliste de lo que planeaste.'],['Nivel','Tu nivel y tu árbol. Cada nivel abre una función nueva.'],['@fab','Tus cuatro puertas. En Registro anotas la expectativa, antes, y el resultado, después",
+  "pt": "Satisfação','Sua satisfação acumulada. Soma o que você obteve em cada resultado, não só o de hoje.'],['Esforço','Quanto esforço você pôs a cada dia.'],['Cumprimento','Quanto você cumpriu do que planejou.'],['Nível','Seu nível e sua árvore. Cada nível abre uma função nova.'],['@fab','Suas quatro portas. Em Registro você anota a expectativa, antes, e o resultado, depois"
  },
  "k0782": {
   "es": "Siguiente',skip:'Saltar',end:'Listo",
