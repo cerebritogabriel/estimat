@@ -1276,8 +1276,8 @@
   "pt": "Toque uma meta específica para dividi-la de novo. Ordene com ↑ ↓: em cima o mais"
  },
  "k0321": {
-  "es": "poner una meta dentro de otra, mantenla apretada y suéltala encima. Para sacarla, suéltala sobre el camino de arriba. Para llevarla a otra rama, suéltala sobre el ícono de Dividir que aparece abajo.',q:'Cómo ordenar y mover metas',moved:'Movida a «',undo:'Deshacer",
-  "pt": "colocar uma meta dentro de outra, mantenha-a pressionada e solte-a em cima. Para tirá-la, solte-a sobre o caminho de cima. Para levá-la a outro ramo, solte-a sobre o ícone de Dividir que aparece embaixo.',q:'Como ordenar e mover metas',moved:'Movida para «',undo:'Desfazer"
+  "es": "poner una meta dentro de otra, mantenla apretada y suéltala encima. Para sacarla, suéltala sobre el camino de abajo. Para llevarla a otra rama, suéltala sobre el ícono de Dividir que aparece abajo.',q:'Cómo ordenar y mover metas',moved:'Movida a «',undo:'Deshacer",
+  "pt": "colocar uma meta dentro de outra, mantenha-a pressionada e solte-a em cima. Para tirá-la, solte-a sobre o caminho de baixo. Para levá-la a outro ramo, solte-a sobre o ícone de Dividir que aparece embaixo.',q:'Como ordenar e mover metas',moved:'Movida para «',undo:'Desfazer"
  },
  "k0322": {
   "es": "¡Tu mapa ya tiene cauce",
