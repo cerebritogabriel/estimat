@@ -844,8 +844,8 @@
   "pt": "A cada peça, sua satisfação soma um pouco mais"
  },
  "k0212": {
-  "es": "satisfacción acumulada en 31 días. Caños de colores encajan a la izquierda y llevan agua al",
-  "pt": "satisfação acumulada em 31 dias. Canos coloridos se encaixam à esquerda e levam água ao"
+  "es": "satisfacción acumulada en 31 días. Flujos finos y rectos llegan desde la izquierda y entran en varios puntos del",
+  "pt": "satisfação acumulada em 31 dias. Fluxos finos e retos chegam pela esquerda e entram em vários pontos do"
  },
  "k0213": {
   "es": "Satisfacción acumulada con la",
@@ -3164,8 +3164,8 @@
   "pt": "Salvo"
  },
  "k0793": {
-  "es": "El mapa es la pieza central, entre otras que la app te ofrece para elegir lo que potencia tu bienestar.",
-  "pt": "O mapa é a peça central, entre outras que o app oferece para você escolher o que potencializa seu bem-estar."
+  "es": "En ese caso, ESTIMAT te ofrece una pieza central: el mapeo de expectativas para el bienestar.",
+  "pt": "Nesse caso, o ESTIMAT oferece a você uma peça central: o mapeamento de expectativas para o bem-estar."
  },
  "k0794": {
   "es": "Con tus acciones específicas, apostamos a que tus expectativas van a",
@@ -4524,16 +4524,16 @@
   "pt": "o que você precisa melhorar no nível corporal?"
  },
  "k1133": {
-  "es": "A veces es mucho, o cuesta elegir. ¿Cómo ordenarlo?",
-  "pt": "Às vezes é muita coisa, ou é difícil escolher. Como organizar?"
+  "es": "¿Qué vale el esfuerzo en ese momento? Dietas, cursos, arte, amigos... Elegir entre todo lo que nos daría satisfacción a veces cuesta.",
+  "pt": "O que vale o esforço nesse momento? Dietas, cursos, arte, amigos... Escolher entre tudo o que nos daria satisfação às vezes é difícil."
  },
  "k1134": {
   "es": "¿Y si contáramos también la satisfacción?",
   "pt": "E se contássemos também a satisfação?"
  },
  "k1135": {
-  "es": "Antes, estimas cuánta te va a dar. Después, anotas cuánta te dio",
-  "pt": "Antes, você estima quanta vai ter. Depois, anota quanta teve"
+  "es": "Con el tiempo, eso responde una pregunta: ¿estoy haciendo lo que más me satisface?",
+  "pt": "Com o tempo, isso responde a uma pergunta: estou fazendo o que mais me satisfaz?"
  },
  "k1137": {
   "es": "Conquistar",
@@ -4700,12 +4700,12 @@
   "pt": "Sim"
  },
  "k1178": {
-  "es": "Pero ¿siempre vale el esfuerzo?",
-  "pt": "Mas será que sempre vale o esforço?"
+  "es": "Pero ¿toda satisfacción vale el esfuerzo?",
+  "pt": "Mas será que toda satisfação vale o esforço?"
  },
  "k1179": {
-  "es": "Si no te vale, hay dos caminos: hacerla más liviana, dividiéndola en pasos más chicos, o elegir otra en tu mapa",
-  "pt": "Se não vale para você, há dois caminhos: deixar mais leve, dividindo em passos menores, ou escolher outra no seu mapa"
+  "es": "Si no te vale, hay dos caminos: cambiar de rumbo o hacer la expectativa más liviana, dividiéndola",
+  "pt": "Se não vale para você, há dois caminhos: mudar de rumo ou deixar a expectativa mais leve, dividindo"
  },
  "k1180": {
   "es": "El recipiente de esfuerzo de la app, llenándose mientras se mide",
