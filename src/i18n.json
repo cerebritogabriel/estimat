@@ -2400,8 +2400,8 @@
   "pt": "Foco de fluxo e nível"
  },
  "k0602": {
-  "es": "Predicción de bienestar</div>'+(a.touchedPron?bar('Esfuerzo',a.pron.m,'#4c9bb3')+bar('Satisfacción",
-  "pt": "Previsão de bem-estar</div>'+(a.touchedPron?bar('Esforço',a.pron.m,'#4c9bb3')+bar('Satisfação"
+  "es": "Predicción de bienestar</div>'+(a.touchedPron||a.pt?(a.touchedPron||a.pt==='m'?bar('Esfuerzo',a.pron.m,'#4c9bb3'):'')+(a.touchedPron||a.pt==='s'?bar('Satisfacción",
+  "pt": "Previsão de bem-estar</div>'+(a.touchedPron||a.pt?(a.touchedPron||a.pt==='m'?bar('Esforço',a.pron.m,'#4c9bb3'):'')+(a.touchedPron||a.pt==='s'?bar('Satisfação"
  },
  "k0603": {
   "es": "Sin predicción todavía. Puedes marcarla en Expectativa",
